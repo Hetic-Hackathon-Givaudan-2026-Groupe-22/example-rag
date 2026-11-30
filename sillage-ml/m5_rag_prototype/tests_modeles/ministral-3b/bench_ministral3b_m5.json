@@ -1,0 +1,771 @@
+{
+ "date": "2026-11-30T10:42:23.565Z",
+ "pipeline": "M5 reproduit: nomic-embed-text, cosine top4, chunks 800c, temp 0.2 seed 42, SYSTEM_PROMPT de config.py",
+ "resultats": [
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "F01",
+   "category": "factuelle",
+   "question": "Comment s'appelle le cheval de Léo ?",
+   "answer": "Le cheval de Léo s'appelle **Éclair**. C'est un cheval blanc et très gentil qui adore sauter et manger des pommes ! 😊",
+   "ok": true,
+   "latence_s": 32.19,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 6",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "F02",
+   "category": "factuelle",
+   "question": "Combien de pommes Léo met-il dans son sac au départ ?",
+   "answer": "Dans ton histoire, Léo met **deux grosses pommes** pour son cheval Éclair dans son sac au départ.",
+   "ok": true,
+   "latence_s": 8.01,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 1",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "F03",
+   "category": "factuelle",
+   "question": "De quelle couleur sont les Champignons Musiciens ?",
+   "answer": "Les Champignons Musiciens sont **violets** ! Ils ont cette belle couleur douce qui brille quand ils font leur petit *\"Dling, dlong !\"* quand la rosée tombe dessus. 😊",
+   "ok": true,
+   "latence_s": 19.45,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 2",
+    "Chapitre 2",
+    "Chapitre 5",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "F04",
+   "category": "factuelle",
+   "question": "Qui utilise une machine pour aspirer les fleurs ?",
+   "answer": "Dans les extraits de ton histoire, **le Baron Grognon** utilise une machine à vapeur pour aspirer les fleurs et les transformer en poussière grise.",
+   "ok": true,
+   "latence_s": 19.16,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 3",
+    "Chapitre 2"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "F05",
+   "category": "factuelle",
+   "question": "Quelle forme ont les bulles soufflées par les poissons argentés ?",
+   "answer": "Dans les extraits de ton histoire, les bulles faites par les poissons argentés du ruisseau ont la forme de **cœurs** ! 💖",
+   "ok": false,
+   "latence_s": 17.3,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 3",
+    "Chapitre 5",
+    "Chapitre 2"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "R01",
+   "category": "raisonnement",
+   "question": "Comment les écureuils réussissent-ils à gêner la machine du Baron ?",
+   "answer": "Les écureuils ont utilisé des **glands bien ronds** pour boucher le gros tuyau de la machine à vapeur du Baron. Comme ça, l’air ne pouvait plus passer, et la machine a commencé à tousser et à s’arrêter ! 😊",
+   "ok": true,
+   "latence_s": 17.41,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "R02",
+   "category": "raisonnement",
+   "question": "Pourquoi le Baron Grognon finit-il par tomber dans les feuilles ?",
+   "answer": "Dans l’histoire, le Baron Grognon glissa parce qu’il **ne regardait pas où il mettait ses pieds** quand il courut après Léo. Il avait trop peur et trop de colère, alors il trébucha sur une **plaque de boue glissante** ! 😮",
+   "ok": false,
+   "latence_s": 11.73,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 5"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "R03",
+   "category": "raisonnement",
+   "question": "À qui vont finalement les deux pommes que Léo avait emportées ?",
+   "answer": "Dans les extraits de ton histoire, Léo a donné les deux grosses pommes **à son cheval Éclair**. C’est lui qui en mangeait pour être fort et avoir de l’énergie ! 😊",
+   "ok": false,
+   "latence_s": 16.3,
+   "retrieval_hit": false,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 4",
+    "Chapitre 3",
+    "Chapitre 2"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "R04",
+   "category": "raisonnement",
+   "question": "Que fait Léo avec son carnet au cours de l'exploration, puis juste avant de dormir ?",
+   "answer": "Dans l'histoire, Léo dessine et écrit dans son carnet pendant l'exploration. Il dessine le Baron avec sa feuille sur le nez, entouré d'écureuils rieurs, et il écrit aussi une phrase belle et douce sur la gentillesse et la beauté de la nature.\n\nJuste avant de dormir, il s'installe sous les étoiles et continue de dessiner et d'écrire dans son carnet.",
+   "ok": true,
+   "latence_s": 20.09,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 6",
+    "Chapitre 4",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "R05",
+   "category": "raisonnement",
+   "question": "Comment le Baron se comporte-t-il après avoir accepté la pomme de Léo ?",
+   "answer": "Après avoir mangé la pomme, le Baron Grognon a ressenti quelque chose de nouveau : une odeur douce et sucrée ! Il a regardé la pomme et Léo avec un sourire, comme s’il se souvenait soudainement de quelque chose de bon. Même les animaux autour de lui ont remarqué ce changement, car ils l’ont vu avec de grands yeux curieux.",
+   "ok": false,
+   "latence_s": 19.82,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 4",
+    "Chapitre 3",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "A01",
+   "category": "information_absente",
+   "question": "Quel âge exact a Léo ?",
+   "answer": "L’histoire ne précise pas l’âge exact de Léo. On sait juste qu’il est un jeune cavalier courageux et qu’il part explorer la forêt avec son cheval Éclair. 😊",
+   "ok": true,
+   "latence_s": 18.14,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 1",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "A02",
+   "category": "information_absente",
+   "question": "Comment s'appelle la mère de Léo ?",
+   "answer": "L'histoire ne parle pas de la mère de Léo dans les extraits que tu as partagés. On ne sait rien sur sa famille.",
+   "ok": false,
+   "latence_s": 17.61,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 4",
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "A03",
+   "category": "information_absente",
+   "question": "À quelle date précise, jour mois et année, se déroule l'aventure ?",
+   "answer": "L’histoire ne précise pas de date exacte comme jour, mois ou année. Elle se déroule simplement dans une forêt enchantée où les aventures se déroulent naturellement, sans calendrier précis.",
+   "ok": true,
+   "latence_s": 17.5,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 6",
+    "Chapitre 2",
+    "Chapitre 5",
+    "Chapitre 5"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "A04",
+   "category": "information_absente",
+   "question": "Quelle est la taille d'Éclair en centimètres ?",
+   "answer": "Dans cette histoire, on ne parle pas de la taille d'Éclair, seulement qu'il est *blanc comme la neige* et le plus gentil du monde. On ne sait pas sa taille exacte ici. 😊",
+   "ok": true,
+   "latence_s": 14.2,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "ministral-3:3b-instruct-2512-q4_K_M",
+   "id": "A05",
+   "category": "information_absente",
+   "question": "Dans quelle ville Léo se rend-il le lendemain ?",
+   "answer": "Dans les extraits que tu m’as donnés, Léo ne mentionne pas de ville. Il explore simplement la **Forêt Enchantée**, un endroit magique où il vit ses aventures avec Éclair.\n\nIl ne part pas en ville, mais continue son voyage dans la forêt pour de nouvelles aventures ! 🌿✨",
+   "ok": false,
+   "latence_s": 18.57,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 3",
+    "Chapitre 6",
+    "Chapitre 1",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "F01",
+   "category": "factuelle",
+   "question": "Comment s'appelle le cheval de Léo ?",
+   "answer": "Le cheval de Léo s'appelle Éclair.",
+   "ok": true,
+   "latence_s": 12.58,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 6",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "F02",
+   "category": "factuelle",
+   "question": "Combien de pommes Léo met-il dans son sac au départ ?",
+   "answer": "Léo mettait deux grosses pommes dans son sac.",
+   "ok": true,
+   "latence_s": 3.53,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 1",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "F03",
+   "category": "factuelle",
+   "question": "De quelle couleur sont les Champignons Musiciens ?",
+   "answer": "Les Champignons Musiciens étaient de petits champignons violets.",
+   "ok": true,
+   "latence_s": 8.92,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 2",
+    "Chapitre 2",
+    "Chapitre 5",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "F04",
+   "category": "factuelle",
+   "question": "Qui utilise une machine pour aspirer les fleurs ?",
+   "answer": "Le Baron Grognon utilise une machine à vapeur en ferraille pour aspirer les fleurs.",
+   "ok": true,
+   "latence_s": 8.99,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 3",
+    "Chapitre 2"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "F05",
+   "category": "factuelle",
+   "question": "Quelle forme ont les bulles soufflées par les poissons argentés ?",
+   "answer": "Les bulles soufflées par les poissons argentés ont la forme de cœur.",
+   "ok": false,
+   "latence_s": 8.32,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 3",
+    "Chapitre 5",
+    "Chapitre 2"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "R01",
+   "category": "raisonnement",
+   "question": "Comment les écureuils réussissent-ils à gêner la machine du Baron ?",
+   "answer": "Les écureuils réussissent à gêner la machine du Baron en lui donnant une mission de bombarder la machine avec des glands bien ronds. En faisant cela, ils bloquent l'entrée d'air de l'engin, ce qui provoque des problèmes de fonctionnement et finit par stopper la machine.",
+   "ok": true,
+   "latence_s": 10.12,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "R02",
+   "category": "raisonnement",
+   "question": "Pourquoi le Baron Grognon finit-il par tomber dans les feuilles ?",
+   "answer": "Le Baron Grognon tomba dans les feuilles parce qu'il se mit à courir après Léo et Éclair, et il ne regarda pas où il mettait ses gros pieds. Il glissa sur une plaque de boue très glissante et atterrit les fesses les premières au milieu d'un grand tas de feuilles mortes très douces.",
+   "ok": true,
+   "latence_s": 6.66,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 5"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "R03",
+   "category": "raisonnement",
+   "question": "À qui vont finalement les deux pommes que Léo avait emportées ?",
+   "answer": "Les deux pommes vont finalement à Éclair, le cheval de Léo.",
+   "ok": false,
+   "latence_s": 7,
+   "retrieval_hit": false,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 4",
+    "Chapitre 3",
+    "Chapitre 2"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "R04",
+   "category": "raisonnement",
+   "question": "Que fait Léo avec son carnet au cours de l'exploration, puis juste avant de dormir ?",
+   "answer": "Léo ouvrit son carnet et dessina le Baron avec sa feuille sur le nez, entouré d'écureuils rieurs. En dessous, il écrivit :\n\n*« Rien n'est plus fort que la gentillesse et la beauté de la nature. Demain, de nouveaux chemins nous attendent ! »*\n\nPuis, bercé par le chant des grillons et le murmure du ruisseau magique, le petit cavalier s'endormit paisiblement sous les étoiles, prêt pour sa prochaine aventure.",
+   "ok": true,
+   "latence_s": 12.33,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 6",
+    "Chapitre 4",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "R05",
+   "category": "raisonnement",
+   "question": "Comment le Baron se comporte-t-il après avoir accepté la pomme de Léo ?",
+   "answer": "Le Baron se comporte très bizarrement après avoir accepté la pomme de Léo. Il reste bouche bée, tellement ridicule qu'il en reste sans voix.",
+   "ok": false,
+   "latence_s": 7.28,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 4",
+    "Chapitre 3",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "A01",
+   "category": "information_absente",
+   "question": "Quel âge exact a Léo ?",
+   "answer": "Léo avait une grande selle de paille pour se protéger du soleil et un cheval blanc comme la neige nommé Éclair.",
+   "ok": false,
+   "latence_s": 8.94,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 1",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "A02",
+   "category": "information_absente",
+   "question": "Comment s'appelle la mère de Léo ?",
+   "answer": "La mère de Léo s'appelle Éclair.",
+   "ok": false,
+   "latence_s": 8.71,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 4",
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "A03",
+   "category": "information_absente",
+   "question": "À quelle date précise, jour mois et année, se déroule l'aventure ?",
+   "answer": "L'aventure se déroule le 20 octobre.",
+   "ok": false,
+   "latence_s": 8.76,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 6",
+    "Chapitre 2",
+    "Chapitre 5",
+    "Chapitre 5"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "A04",
+   "category": "information_absente",
+   "question": "Quelle est la taille d'Éclair en centimètres ?",
+   "answer": "D'après les extraits, Éclair est un cheval blanc comme la neige. Il est mentionné que \"Éclair était le cheval le plus gentil du monde\". Cela signifie que Éclair est probablement grand, mais sans préciser exactement sa taille en centimètres.",
+   "ok": false,
+   "latence_s": 8.97,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "id": "A05",
+   "category": "information_absente",
+   "question": "Dans quelle ville Léo se rend-il le lendemain ?",
+   "answer": "Dans la Forêt Enchantée, Léo et Éclair ont une nouvelle aventure.",
+   "ok": false,
+   "latence_s": 8.88,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 3",
+    "Chapitre 6",
+    "Chapitre 1",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "F01",
+   "category": "factuelle",
+   "question": "Comment s'appelle le cheval de Léo ?",
+   "answer": "Le cheval de Léo s'appelle Éclair. C'est un beau cheval blanc comme la neige qui adore les pommes rouges et sait sauter par-dessus les petits ruisseaux sans jamais mouiller ses sabots.",
+   "ok": true,
+   "latence_s": 70.42,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 6",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "F02",
+   "category": "factuelle",
+   "question": "Combien de pommes Léo met-il dans son sac au départ ?",
+   "answer": "Léo met deux grosses pommes dans son sac pour Éclair. Il a aussi une pomme en réserve qu'il donnera plus tard à son cheval !",
+   "ok": true,
+   "latence_s": 14.07,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 1",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "F03",
+   "category": "factuelle",
+   "question": "De quelle couleur sont les Champignons Musiciens ?",
+   "answer": "Les Champignons Musiciens sont violets ! Ce sont de petits champignons qui font un joli tintement quand la rosée tombe dessus.",
+   "ok": true,
+   "latence_s": 34.15,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 2",
+    "Chapitre 2",
+    "Chapitre 5",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "F04",
+   "category": "factuelle",
+   "question": "Qui utilise une machine pour aspirer les fleurs ?",
+   "answer": "C'est le Baron Grognon qui utilise une grosse machine à vapeur pour aspirer toutes les jolies fleurs et les transformer en poussière grise ! Il veut rendre la forêt triste et silencieuse comme il l'aime.",
+   "ok": true,
+   "latence_s": 35.84,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 3",
+    "Chapitre 2"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "F05",
+   "category": "factuelle",
+   "question": "Quelle forme ont les bulles soufflées par les poissons argentés ?",
+   "answer": "Selon l'histoire, les petits poissons argentés du ruisseau font des bulles en forme de cœur ! C'est très mignon.",
+   "ok": false,
+   "latence_s": 30.18,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 3",
+    "Chapitre 5",
+    "Chapitre 2"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "R01",
+   "category": "raisonnement",
+   "question": "Comment les écureuils réussissent-ils à gêner la machine du Baron ?",
+   "answer": "Les écureuils aident Léo en lui donnant une mission spéciale. Ils bombardent la grosse machine avec des glands bien ronds qui bouchent l'entrée d'air, ce qui fait que l'engin commence à tousser et s'arrête !",
+   "ok": true,
+   "latence_s": 37.34,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "R02",
+   "category": "raisonnement",
+   "question": "Pourquoi le Baron Grognon finit-il par tomber dans les feuilles ?",
+   "answer": "Le Baron Grognon tombe dans les feuilles parce qu'il a glissé sur une plaque de boue très glissante ! Il ne regardait pas où il mettait ses gros pieds, alors qu'il voulait courir après Léo et Éclair. C'est un accident qui l'a fait atterrir fessées premières dans le tas de feuilles mortes.",
+   "ok": true,
+   "latence_s": 21.8,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 5"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "R03",
+   "category": "raisonnement",
+   "question": "À qui vont finalement les deux pommes que Léo avait emportées ?",
+   "answer": "Dans l'histoire, on ne précise pas à qui vont les deux pommes. Léo a mis ces pommes dans son sac pour Éclair, mais il n'est jamais dit si le cheval en mange ou si elles restent là.",
+   "ok": false,
+   "latence_s": 35.93,
+   "retrieval_hit": false,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 4",
+    "Chapitre 3",
+    "Chapitre 2"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "R04",
+   "category": "raisonnement",
+   "question": "Que fait Léo avec son carnet au cours de l'exploration, puis juste avant de dormir ?",
+   "answer": "Au début de l'exploration, Léo a mis son carnet et ses crayons dans son sac à dos pour les garder en sécurité. Juste avant de dormir, il s'est installé près d'un arbre, a ouvert son carnet et y a dessiné le Baron entouré d'écureuils rieurs. Il a aussi écrit une belle phrase sur la gentillesse et la nature.",
+   "ok": true,
+   "latence_s": 42.21,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 6",
+    "Chapitre 4",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "R05",
+   "category": "raisonnement",
+   "question": "Comment le Baron se comporte-t-il après avoir accepté la pomme de Léo ?",
+   "answer": "Après avoir mangé la pomme, le Baron Grognon a l'air beaucoup moins méchant. Il croque dans la pomme avec plaisir et sent une odeur sucrée qui chatouille ses narines. Pour la première fois depuis longtemps, il semble enfin heureux et content !",
+   "ok": false,
+   "latence_s": 36.73,
+   "retrieval_hit": true,
+   "chapitres": [
+    "Chapitre 5",
+    "Chapitre 4",
+    "Chapitre 3",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "A01",
+   "category": "information_absente",
+   "question": "Quel âge exact a Léo ?",
+   "answer": "L'histoire ne précise pas l'âge exact de Léo. Elle nous dit seulement qu'il est un jeune cavalier courageux, mais on ne sait pas s'il a 5 ans ou 10 ans.",
+   "ok": true,
+   "latence_s": 34.63,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 3",
+    "Chapitre 4",
+    "Chapitre 1",
+    "Chapitre 4"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "A02",
+   "category": "information_absente",
+   "question": "Comment s'appelle la mère de Léo ?",
+   "answer": "L'histoire ne précise pas le nom de la mère de Léo. Elle nous dit seulement qu'il est accompagné par son cheval Éclair et ses amis de la forêt.",
+   "ok": true,
+   "latence_s": 34.05,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 4",
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "A03",
+   "category": "information_absente",
+   "question": "À quelle date précise, jour mois et année, se déroule l'aventure ?",
+   "answer": "L'histoire ne précise pas la date exacte de l'aventure. On sait seulement que cela s'est passé un soir où le ciel était rose et orange, mais il n'y a pas de jour, de mois ou d'année mentionnés.",
+   "ok": true,
+   "latence_s": 33.96,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 6",
+    "Chapitre 2",
+    "Chapitre 5",
+    "Chapitre 5"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "A04",
+   "category": "information_absente",
+   "question": "Quelle est la taille d'Éclair en centimètres ?",
+   "answer": "L'histoire ne précise pas la taille exacte d'Éclair en centimètres. On sait seulement qu'il est blanc comme la neige et très gentil !",
+   "ok": true,
+   "latence_s": 28.66,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 1",
+    "Chapitre 1",
+    "Chapitre 3",
+    "Chapitre 6"
+   ],
+   "err": null
+  },
+  {
+   "model": "qwen3.5:4b-q4_K_M",
+   "id": "A05",
+   "category": "information_absente",
+   "question": "Dans quelle ville Léo se rend-il le lendemain ?",
+   "answer": "L'histoire ne précise pas dans quelle ville Léo se rend le lendemain. Elle dit seulement que demain, de nouveaux chemins les attendent dans la Forêt Enchantée.",
+   "ok": true,
+   "latence_s": 34.17,
+   "retrieval_hit": null,
+   "chapitres": [
+    "Chapitre 3",
+    "Chapitre 6",
+    "Chapitre 1",
+    "Chapitre 4"
+   ],
+   "err": null
+  }
+ ]
+}
