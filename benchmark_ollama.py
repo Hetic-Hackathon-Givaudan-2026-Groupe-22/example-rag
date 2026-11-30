@@ -23,7 +23,8 @@ ROOT = Path(__file__).resolve().parent
 
 
 def normalize(value: str) -> str:
-    s = unicodedata.normalize("NFD", value.lower())
+    s = value.lower().replace("œ", "oe").replace("æ", "ae").replace("’", "'")
+    s = unicodedata.normalize("NFD", s)
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     return re.sub(r"\s+", " ", s)
 
