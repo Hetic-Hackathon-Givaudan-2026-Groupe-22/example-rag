@@ -1,0 +1,576 @@
+﻿market,batch_id,batch_index,filename,topic_id,query,source_lot,review_warning
+US,US_001,1,GT_BATCH__US__001.csv,citrus_shikuwasa,shikuwasa citrus,LOT2_NOUVEAU,Faible volume possible hors Japon; translittérations multiples
+US,US_001,1,GT_BATCH__US__001.csv,citrus_sudachi,sudachi citrus,LOT2_NOUVEAU,Faible volume possible hors Japon; terme local à vérifier
+US,US_001,1,GT_BATCH__US__001.csv,konjac,konjac,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_001,1,GT_BATCH__US__001.csv,lotus,lotus root,LOT2_NOUVEAU,« lotus root » plutôt que fleur/marque
+US,US_001,1,GT_BATCH__US__001.csv,seaweed,edible seaweed,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_002,2,GT_BATCH__US__002.csv,shiitake,shiitake,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_002,2,GT_BATCH__US__002.csv,soy_sauce,soy sauce,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_002,2,GT_BATCH__US__002.csv,tofu,tofu recipes,LOT2_NOUVEAU,« tofu recipes » sous-couvre les autres recherches
+US,US_002,2,GT_BATCH__US__002.csv,truffle,truffle mushroom,LOT2_NOUVEAU,« truffle mushroom » exclut principalement les truffes chocolat
+US,US_002,2,GT_BATCH__US__002.csv,ume,ume plum,LOT2_NOUVEAU,« ume plum » distingue le fruit du terme court
+US,US_003,3,GT_BATCH__US__003.csv,wasabi,wasabi,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_003,3,GT_BATCH__US__003.csv,date_fruit,medjool dates,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_003,3,GT_BATCH__US__003.csv,papaya,papaya fruit,LOT1_RESTANT,
+US,US_003,3,GT_BATCH__US__003.csv,pistachio_chocolate,pistachio chocolate,LOT1_RESTANT,sous-concept ou proche de concept V1
+US,US_003,3,GT_BATCH__US__003.csv,pomegranate,pomegranate fruit,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_004,4,GT_BATCH__US__004.csv,smoked_paprika,smoked paprika,LOT1_RESTANT,
+US,US_004,4,GT_BATCH__US__004.csv,ube_halaya,ube halaya,LOT1_RESTANT,
+US,US_004,4,GT_BATCH__US__004.csv,bergamot,bergamot,LOT1_RESTANT,
+US,US_004,4,GT_BATCH__US__004.csv,black_garlic,black garlic,LOT1_RESTANT,
+US,US_004,4,GT_BATCH__US__004.csv,black_lime,black lime food,LOT1_RESTANT,
+US,US_005,5,GT_BATCH__US__005.csv,calamansi,calamansi,LOT1_RESTANT,
+US,US_005,5,GT_BATCH__US__005.csv,cardamom,cardamom spice,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_005,5,GT_BATCH__US__005.csv,dragon_fruit,dragon fruit,LOT1_RESTANT,
+US,US_005,5,GT_BATCH__US__005.csv,elderflower,elderflower,LOT1_RESTANT,
+US,US_005,5,GT_BATCH__US__005.csv,guava,guava,LOT1_RESTANT,
+US,US_006,6,GT_BATCH__US__006.csv,jackfruit,jackfruit,LOT1_RESTANT,
+US,US_006,6,GT_BATCH__US__006.csv,kumquat,kumquat,LOT1_RESTANT,
+US,US_006,6,GT_BATCH__US__006.csv,pandan,pandan food,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_006,6,GT_BATCH__US__006.csv,passion_fruit,passion fruit,LOT1_RESTANT,
+US,US_006,6,GT_BATCH__US__006.csv,sakura,sakura food,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_007,7,GT_BATCH__US__007.csv,shiso,shiso leaf,LOT1_RESTANT,
+US,US_007,7,GT_BATCH__US__007.csv,tahini,tahini,LOT1_RESTANT,
+US,US_007,7,GT_BATCH__US__007.csv,tamarind,tamarind,LOT1_RESTANT,
+US,US_007,7,GT_BATCH__US__007.csv,brownie,brownie,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_007,7,GT_BATCH__US__007.csv,cocoa,cocoa powder,LOT2_NOUVEAU,« cocoa powder » ne mesure pas tous les usages cacao
+US,US_008,8,GT_BATCH__US__008.csv,cookie_dough,cookie dough,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_008,8,GT_BATCH__US__008.csv,gingerbread,gingerbread,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_008,8,GT_BATCH__US__008.csv,marshmallow,marshmallow,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_008,8,GT_BATCH__US__008.csv,nougat,nougat,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_008,8,GT_BATCH__US__008.csv,panna_cotta,panna cotta,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_009,9,GT_BATCH__US__009.csv,praline,praline dessert,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_009,9,GT_BATCH__US__009.csv,bulgogi,bulgogi,LOT1_RESTANT,
+US,US_009,9,GT_BATCH__US__009.csv,furikake,furikake seasoning,LOT1_RESTANT,
+US,US_009,9,GT_BATCH__US__009.csv,hibiscus,hibiscus tea,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_009,9,GT_BATCH__US__009.csv,kombu,kombu seaweed,LOT1_RESTANT,
+US,US_010,10,GT_BATCH__US__010.csv,nori,nori seaweed,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_010,10,GT_BATCH__US__010.csv,pumpkin_spice,pumpkin spice,LOT1_RESTANT,
+US,US_010,10,GT_BATCH__US__010.csv,ras_el_hanout,ras el hanout,LOT1_RESTANT,
+US,US_010,10,GT_BATCH__US__010.csv,saffron,saffron spice,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_010,10,GT_BATCH__US__010.csv,tom_yum,tom yum,LOT1_RESTANT,
+US,US_011,11,GT_BATCH__US__011.csv,turmeric,turmeric food,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_011,11,GT_BATCH__US__011.csv,wakame,wakame,LOT1_RESTANT,
+US,US_011,11,GT_BATCH__US__011.csv,zaatar,zaatar,LOT1_RESTANT,
+US,US_011,11,GT_BATCH__US__011.csv,almond,almond recipes,LOT2_NOUVEAU,« almond recipes » restreint à cuisine
+US,US_011,11,GT_BATCH__US__011.csv,brown_sugar,brown sugar,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_012,12,GT_BATCH__US__012.csv,cashew,cashew nut,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_012,12,GT_BATCH__US__012.csv,cinnamon,cinnamon spice,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_012,12,GT_BATCH__US__012.csv,ginger,ginger food,LOT2_NOUVEAU,"« ginger food » réduit ambiguïtés, mais sous-couvre"
+US,US_012,12,GT_BATCH__US__012.csv,hazelnut,hazelnut,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_012,12,GT_BATCH__US__012.csv,honey,honey food,LOT2_NOUVEAU,« honey food » peut sous-couvrir la demande; relecture conseillée
+US,US_013,13,GT_BATCH__US__013.csv,lavender,lavender food,LOT2_NOUVEAU,"« lavender food » réduit jardinage/parfum, faible volume possible"
+US,US_013,13,GT_BATCH__US__013.csv,maple,maple syrup,LOT2_NOUVEAU,« maple syrup » évite l’érable comme arbre/lieu
+US,US_013,13,GT_BATCH__US__013.csv,peanut_butter,peanut butter,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_013,13,GT_BATCH__US__013.csv,rosehip,rosehip tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_013,13,GT_BATCH__US__013.csv,vanilla,vanilla flavor,LOT2_NOUVEAU,« vanilla flavor » restreint à contexte gustatif
+US,US_014,14,GT_BATCH__US__014.csv,blackcurrant,blackcurrant,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_014,14,GT_BATCH__US__014.csv,blueberry,blueberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_014,14,GT_BATCH__US__014.csv,clementine,clementine fruit,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_014,14,GT_BATCH__US__014.csv,coconut,coconut food,LOT2_NOUVEAU,"« coconut food » réduit ambiguïtés, mais sous-couvre"
+US,US_014,14,GT_BATCH__US__014.csv,cranberry,cranberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_015,15,GT_BATCH__US__015.csv,fig,fig fruit,LOT2_NOUVEAU,Mot anglais potentiellement ambigu; requête « fig fruit »
+US,US_015,15,GT_BATCH__US__015.csv,lychee,lychee,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_015,15,GT_BATCH__US__015.csv,mango,mango,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_015,15,GT_BATCH__US__015.csv,peach,peach,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_015,15,GT_BATCH__US__015.csv,raspberry,raspberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_016,16,GT_BATCH__US__016.csv,watermelon,watermelon,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_016,16,GT_BATCH__US__016.csv,baklava,baklava,LOT1_RESTANT,
+US,US_016,16,GT_BATCH__US__016.csv,bubble_tea,bubble tea,LOT1_RESTANT,
+US,US_016,16,GT_BATCH__US__016.csv,cheesecake,cheesecake,LOT1_RESTANT,
+US,US_016,16,GT_BATCH__US__016.csv,churros,churros,LOT1_RESTANT,
+US,US_017,17,GT_BATCH__US__017.csv,creme_brulee,creme brulee,LOT1_RESTANT,
+US,US_017,17,GT_BATCH__US__017.csv,falafel,falafel,LOT1_RESTANT,
+US,US_017,17,GT_BATCH__US__017.csv,halva,halva,LOT1_RESTANT,
+US,US_017,17,GT_BATCH__US__017.csv,hummus,hummus,LOT1_RESTANT,
+US,US_017,17,GT_BATCH__US__017.csv,pistachio_cream,pistachio cream,LOT1_RESTANT,sous-concept ou proche de concept V1
+US,US_018,18,GT_BATCH__US__018.csv,salted_caramel,salted caramel,LOT1_RESTANT,
+US,US_018,18,GT_BATCH__US__018.csv,shawarma,shawarma,LOT1_RESTANT,
+US,US_018,18,GT_BATCH__US__018.csv,speculoos,speculoos,LOT1_RESTANT,
+US,US_018,18,GT_BATCH__US__018.csv,taro,taro food,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_018,18,GT_BATCH__US__018.csv,tiramisu,tiramisu,LOT1_RESTANT,
+US,US_019,19,GT_BATCH__US__019.csv,avocado,avocado recipes,LOT2_NOUVEAU,« avocado recipes » non équivalent à tous les usages d’avocat
+US,US_019,19,GT_BATCH__US__019.csv,black_bean,black beans,LOT2_NOUVEAU,« black beans » nourriture
+US,US_019,19,GT_BATCH__US__019.csv,black_pepper,black pepper spice,LOT2_NOUVEAU,« black pepper spice » cible culinaires
+US,US_019,19,GT_BATCH__US__019.csv,buckwheat,buckwheat,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_019,19,GT_BATCH__US__019.csv,chickpea,chickpea recipes,LOT2_NOUVEAU,« chickpea recipes » sous-couvre les autres recherches
+US,US_020,20,GT_BATCH__US__020.csv,harissa,harissa,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_020,20,GT_BATCH__US__020.csv,lentil,lentil recipes,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_020,20,GT_BATCH__US__020.csv,mushroom,mushroom recipes,LOT2_NOUVEAU,"« mushroom recipes » cible les recherches culinaires, couverture non exhaustive"
+US,US_020,20,GT_BATCH__US__020.csv,pumpkin,pumpkin recipes,LOT2_NOUVEAU,« pumpkin recipes » ne mesure pas tous les usages du potiron
+US,US_020,20,GT_BATCH__US__020.csv,quinoa,quinoa recipes,LOT2_NOUVEAU,« quinoa recipes » sous-couvre les mentions de quinoa
+US,US_021,21,GT_BATCH__US__021.csv,star_anise,star anise spice,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_021,21,GT_BATCH__US__021.csv,sweet_potato,sweet potato,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_021,21,GT_BATCH__US__021.csv,tajin_seasoning,tajin seasoning,LOT2_NOUVEAU,Attention marque Tajín et tagine; vérifier sémantique locale
+US,US_021,21,GT_BATCH__US__021.csv,black_tea,black tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_021,21,GT_BATCH__US__021.csv,chamomile,chamomile tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_022,22,GT_BATCH__US__022.csv,green_tea,green tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_022,22,GT_BATCH__US__022.csv,oolong_tea,oolong tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+US,US_022,22,GT_BATCH__US__022.csv,spirulina,spirulina food,LOT2_NOUVEAU,Requête alimentaire; risque de contenus supplémentation
+US,US_022,22,GT_BATCH__US__022.csv,earl_grey,earl grey tea,LOT1_RESTANT,
+US,US_022,22,GT_BATCH__US__022.csv,koji,koji fermentation,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_023,23,GT_BATCH__US__023.csv,matcha_latte,matcha latte,LOT1_RESTANT,sous-concept ou proche de concept V1
+US,US_023,23,GT_BATCH__US__023.csv,natto,natto,LOT1_RESTANT,
+US,US_023,23,GT_BATCH__US__023.csv,rooibos,rooibos tea,LOT1_RESTANT,homonymie/contexte a verifier
+US,US_023,23,GT_BATCH__US__023.csv,sourdough,sourdough,LOT1_RESTANT,
+US,US_023,23,GT_BATCH__US__023.csv,tempeh,tempeh,LOT1_RESTANT,
+FR,FR_001,1,GT_BATCH__FR__001.csv,citrus_shikuwasa,shikuwasa citrus,LOT2_NOUVEAU,Faible volume possible hors Japon; translittérations multiples
+FR,FR_001,1,GT_BATCH__FR__001.csv,citrus_sudachi,sudachi citrus,LOT2_NOUVEAU,Faible volume possible hors Japon; terme local à vérifier
+FR,FR_001,1,GT_BATCH__FR__001.csv,konjac,konjac,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_001,1,GT_BATCH__FR__001.csv,lotus,lotus root,LOT2_NOUVEAU,« lotus root » plutôt que fleur/marque
+FR,FR_001,1,GT_BATCH__FR__001.csv,seaweed,edible seaweed,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_002,2,GT_BATCH__FR__002.csv,shiitake,shiitake,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_002,2,GT_BATCH__FR__002.csv,soy_sauce,soy sauce,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_002,2,GT_BATCH__FR__002.csv,tofu,tofu recipes,LOT2_NOUVEAU,« tofu recipes » sous-couvre les autres recherches
+FR,FR_002,2,GT_BATCH__FR__002.csv,truffle,truffle mushroom,LOT2_NOUVEAU,« truffle mushroom » exclut principalement les truffes chocolat
+FR,FR_002,2,GT_BATCH__FR__002.csv,ume,ume plum,LOT2_NOUVEAU,« ume plum » distingue le fruit du terme court
+FR,FR_003,3,GT_BATCH__FR__003.csv,wasabi,wasabi,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_003,3,GT_BATCH__FR__003.csv,date_fruit,medjool dates,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_003,3,GT_BATCH__FR__003.csv,papaya,papaya fruit,LOT1_RESTANT,
+FR,FR_003,3,GT_BATCH__FR__003.csv,pistachio_chocolate,pistachio chocolate,LOT1_RESTANT,sous-concept ou proche de concept V1
+FR,FR_003,3,GT_BATCH__FR__003.csv,pomegranate,pomegranate fruit,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_004,4,GT_BATCH__FR__004.csv,smoked_paprika,smoked paprika,LOT1_RESTANT,
+FR,FR_004,4,GT_BATCH__FR__004.csv,ube_halaya,ube halaya,LOT1_RESTANT,
+FR,FR_004,4,GT_BATCH__FR__004.csv,bergamot,bergamot,LOT1_RESTANT,
+FR,FR_004,4,GT_BATCH__FR__004.csv,black_garlic,black garlic,LOT1_RESTANT,
+FR,FR_004,4,GT_BATCH__FR__004.csv,black_lime,black lime food,LOT1_RESTANT,
+FR,FR_005,5,GT_BATCH__FR__005.csv,calamansi,calamansi,LOT1_RESTANT,
+FR,FR_005,5,GT_BATCH__FR__005.csv,cardamom,cardamom spice,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_005,5,GT_BATCH__FR__005.csv,dragon_fruit,dragon fruit,LOT1_RESTANT,
+FR,FR_005,5,GT_BATCH__FR__005.csv,elderflower,elderflower,LOT1_RESTANT,
+FR,FR_005,5,GT_BATCH__FR__005.csv,guava,guava,LOT1_RESTANT,
+FR,FR_006,6,GT_BATCH__FR__006.csv,jackfruit,jackfruit,LOT1_RESTANT,
+FR,FR_006,6,GT_BATCH__FR__006.csv,kumquat,kumquat,LOT1_RESTANT,
+FR,FR_006,6,GT_BATCH__FR__006.csv,pandan,pandan food,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_006,6,GT_BATCH__FR__006.csv,passion_fruit,passion fruit,LOT1_RESTANT,
+FR,FR_006,6,GT_BATCH__FR__006.csv,sakura,sakura food,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_007,7,GT_BATCH__FR__007.csv,shiso,shiso leaf,LOT1_RESTANT,
+FR,FR_007,7,GT_BATCH__FR__007.csv,tahini,tahini,LOT1_RESTANT,
+FR,FR_007,7,GT_BATCH__FR__007.csv,tamarind,tamarind,LOT1_RESTANT,
+FR,FR_007,7,GT_BATCH__FR__007.csv,brownie,brownie,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_007,7,GT_BATCH__FR__007.csv,cocoa,cocoa powder,LOT2_NOUVEAU,« cocoa powder » ne mesure pas tous les usages cacao
+FR,FR_008,8,GT_BATCH__FR__008.csv,cookie_dough,cookie dough,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_008,8,GT_BATCH__FR__008.csv,gingerbread,gingerbread,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_008,8,GT_BATCH__FR__008.csv,marshmallow,marshmallow,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_008,8,GT_BATCH__FR__008.csv,nougat,nougat,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_008,8,GT_BATCH__FR__008.csv,panna_cotta,panna cotta,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_009,9,GT_BATCH__FR__009.csv,praline,praline dessert,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_009,9,GT_BATCH__FR__009.csv,bulgogi,bulgogi,LOT1_RESTANT,
+FR,FR_009,9,GT_BATCH__FR__009.csv,furikake,furikake seasoning,LOT1_RESTANT,
+FR,FR_009,9,GT_BATCH__FR__009.csv,hibiscus,hibiscus tea,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_009,9,GT_BATCH__FR__009.csv,kombu,kombu seaweed,LOT1_RESTANT,
+FR,FR_010,10,GT_BATCH__FR__010.csv,nori,nori seaweed,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_010,10,GT_BATCH__FR__010.csv,pumpkin_spice,pumpkin spice,LOT1_RESTANT,
+FR,FR_010,10,GT_BATCH__FR__010.csv,ras_el_hanout,ras el hanout,LOT1_RESTANT,
+FR,FR_010,10,GT_BATCH__FR__010.csv,saffron,saffron spice,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_010,10,GT_BATCH__FR__010.csv,tom_yum,tom yum,LOT1_RESTANT,
+FR,FR_011,11,GT_BATCH__FR__011.csv,turmeric,turmeric food,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_011,11,GT_BATCH__FR__011.csv,wakame,wakame,LOT1_RESTANT,
+FR,FR_011,11,GT_BATCH__FR__011.csv,zaatar,zaatar,LOT1_RESTANT,
+FR,FR_011,11,GT_BATCH__FR__011.csv,almond,almond recipes,LOT2_NOUVEAU,« almond recipes » restreint à cuisine
+FR,FR_011,11,GT_BATCH__FR__011.csv,brown_sugar,brown sugar,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_012,12,GT_BATCH__FR__012.csv,cashew,cashew nut,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_012,12,GT_BATCH__FR__012.csv,cinnamon,cinnamon spice,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_012,12,GT_BATCH__FR__012.csv,ginger,ginger food,LOT2_NOUVEAU,"« ginger food » réduit ambiguïtés, mais sous-couvre"
+FR,FR_012,12,GT_BATCH__FR__012.csv,hazelnut,hazelnut,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_012,12,GT_BATCH__FR__012.csv,honey,honey food,LOT2_NOUVEAU,« honey food » peut sous-couvrir la demande; relecture conseillée
+FR,FR_013,13,GT_BATCH__FR__013.csv,lavender,lavender food,LOT2_NOUVEAU,"« lavender food » réduit jardinage/parfum, faible volume possible"
+FR,FR_013,13,GT_BATCH__FR__013.csv,maple,maple syrup,LOT2_NOUVEAU,« maple syrup » évite l’érable comme arbre/lieu
+FR,FR_013,13,GT_BATCH__FR__013.csv,peanut_butter,peanut butter,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_013,13,GT_BATCH__FR__013.csv,rosehip,rosehip tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_013,13,GT_BATCH__FR__013.csv,vanilla,vanilla flavor,LOT2_NOUVEAU,« vanilla flavor » restreint à contexte gustatif
+FR,FR_014,14,GT_BATCH__FR__014.csv,blackcurrant,blackcurrant,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_014,14,GT_BATCH__FR__014.csv,blueberry,blueberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_014,14,GT_BATCH__FR__014.csv,clementine,clementine fruit,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_014,14,GT_BATCH__FR__014.csv,coconut,coconut food,LOT2_NOUVEAU,"« coconut food » réduit ambiguïtés, mais sous-couvre"
+FR,FR_014,14,GT_BATCH__FR__014.csv,cranberry,cranberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_015,15,GT_BATCH__FR__015.csv,fig,fig fruit,LOT2_NOUVEAU,Mot anglais potentiellement ambigu; requête « fig fruit »
+FR,FR_015,15,GT_BATCH__FR__015.csv,lychee,lychee,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_015,15,GT_BATCH__FR__015.csv,mango,mango,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_015,15,GT_BATCH__FR__015.csv,peach,peach,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_015,15,GT_BATCH__FR__015.csv,raspberry,raspberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_016,16,GT_BATCH__FR__016.csv,watermelon,watermelon,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_016,16,GT_BATCH__FR__016.csv,baklava,baklava,LOT1_RESTANT,
+FR,FR_016,16,GT_BATCH__FR__016.csv,bubble_tea,bubble tea,LOT1_RESTANT,
+FR,FR_016,16,GT_BATCH__FR__016.csv,cheesecake,cheesecake,LOT1_RESTANT,
+FR,FR_016,16,GT_BATCH__FR__016.csv,churros,churros,LOT1_RESTANT,
+FR,FR_017,17,GT_BATCH__FR__017.csv,creme_brulee,creme brulee,LOT1_RESTANT,
+FR,FR_017,17,GT_BATCH__FR__017.csv,falafel,falafel,LOT1_RESTANT,
+FR,FR_017,17,GT_BATCH__FR__017.csv,halva,halva,LOT1_RESTANT,
+FR,FR_017,17,GT_BATCH__FR__017.csv,hummus,hummus,LOT1_RESTANT,
+FR,FR_017,17,GT_BATCH__FR__017.csv,pistachio_cream,pistachio cream,LOT1_RESTANT,sous-concept ou proche de concept V1
+FR,FR_018,18,GT_BATCH__FR__018.csv,salted_caramel,salted caramel,LOT1_RESTANT,
+FR,FR_018,18,GT_BATCH__FR__018.csv,shawarma,shawarma,LOT1_RESTANT,
+FR,FR_018,18,GT_BATCH__FR__018.csv,speculoos,speculoos,LOT1_RESTANT,
+FR,FR_018,18,GT_BATCH__FR__018.csv,taro,taro food,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_018,18,GT_BATCH__FR__018.csv,tiramisu,tiramisu,LOT1_RESTANT,
+FR,FR_019,19,GT_BATCH__FR__019.csv,avocado,avocado recipes,LOT2_NOUVEAU,« avocado recipes » non équivalent à tous les usages d’avocat
+FR,FR_019,19,GT_BATCH__FR__019.csv,black_bean,black beans,LOT2_NOUVEAU,« black beans » nourriture
+FR,FR_019,19,GT_BATCH__FR__019.csv,black_pepper,black pepper spice,LOT2_NOUVEAU,« black pepper spice » cible culinaires
+FR,FR_019,19,GT_BATCH__FR__019.csv,buckwheat,buckwheat,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_019,19,GT_BATCH__FR__019.csv,chickpea,chickpea recipes,LOT2_NOUVEAU,« chickpea recipes » sous-couvre les autres recherches
+FR,FR_020,20,GT_BATCH__FR__020.csv,harissa,harissa,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_020,20,GT_BATCH__FR__020.csv,lentil,lentil recipes,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_020,20,GT_BATCH__FR__020.csv,mushroom,mushroom recipes,LOT2_NOUVEAU,"« mushroom recipes » cible les recherches culinaires, couverture non exhaustive"
+FR,FR_020,20,GT_BATCH__FR__020.csv,pumpkin,pumpkin recipes,LOT2_NOUVEAU,« pumpkin recipes » ne mesure pas tous les usages du potiron
+FR,FR_020,20,GT_BATCH__FR__020.csv,quinoa,quinoa recipes,LOT2_NOUVEAU,« quinoa recipes » sous-couvre les mentions de quinoa
+FR,FR_021,21,GT_BATCH__FR__021.csv,star_anise,star anise spice,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_021,21,GT_BATCH__FR__021.csv,sweet_potato,sweet potato,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_021,21,GT_BATCH__FR__021.csv,tajin_seasoning,tajin seasoning,LOT2_NOUVEAU,Attention marque Tajín et tagine; vérifier sémantique locale
+FR,FR_021,21,GT_BATCH__FR__021.csv,black_tea,black tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_021,21,GT_BATCH__FR__021.csv,chamomile,chamomile tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_022,22,GT_BATCH__FR__022.csv,green_tea,green tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_022,22,GT_BATCH__FR__022.csv,oolong_tea,oolong tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+FR,FR_022,22,GT_BATCH__FR__022.csv,spirulina,spirulina food,LOT2_NOUVEAU,Requête alimentaire; risque de contenus supplémentation
+FR,FR_022,22,GT_BATCH__FR__022.csv,earl_grey,earl grey tea,LOT1_RESTANT,
+FR,FR_022,22,GT_BATCH__FR__022.csv,koji,koji fermentation,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_023,23,GT_BATCH__FR__023.csv,matcha_latte,matcha latte,LOT1_RESTANT,sous-concept ou proche de concept V1
+FR,FR_023,23,GT_BATCH__FR__023.csv,natto,natto,LOT1_RESTANT,
+FR,FR_023,23,GT_BATCH__FR__023.csv,rooibos,rooibos tea,LOT1_RESTANT,homonymie/contexte a verifier
+FR,FR_023,23,GT_BATCH__FR__023.csv,sourdough,sourdough,LOT1_RESTANT,
+FR,FR_023,23,GT_BATCH__FR__023.csv,tempeh,tempeh,LOT1_RESTANT,
+JP,JP_001,1,GT_BATCH__JP__001.csv,citrus_shikuwasa,shikuwasa citrus,LOT2_NOUVEAU,Faible volume possible hors Japon; translittérations multiples
+JP,JP_001,1,GT_BATCH__JP__001.csv,citrus_sudachi,sudachi citrus,LOT2_NOUVEAU,Faible volume possible hors Japon; terme local à vérifier
+JP,JP_001,1,GT_BATCH__JP__001.csv,konjac,konjac,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_001,1,GT_BATCH__JP__001.csv,lotus,lotus root,LOT2_NOUVEAU,« lotus root » plutôt que fleur/marque
+JP,JP_001,1,GT_BATCH__JP__001.csv,seaweed,edible seaweed,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_002,2,GT_BATCH__JP__002.csv,shiitake,shiitake,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_002,2,GT_BATCH__JP__002.csv,soy_sauce,soy sauce,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_002,2,GT_BATCH__JP__002.csv,tofu,tofu recipes,LOT2_NOUVEAU,« tofu recipes » sous-couvre les autres recherches
+JP,JP_002,2,GT_BATCH__JP__002.csv,truffle,truffle mushroom,LOT2_NOUVEAU,« truffle mushroom » exclut principalement les truffes chocolat
+JP,JP_002,2,GT_BATCH__JP__002.csv,ume,ume plum,LOT2_NOUVEAU,« ume plum » distingue le fruit du terme court
+JP,JP_003,3,GT_BATCH__JP__003.csv,wasabi,wasabi,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_003,3,GT_BATCH__JP__003.csv,date_fruit,medjool dates,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_003,3,GT_BATCH__JP__003.csv,papaya,papaya fruit,LOT1_RESTANT,
+JP,JP_003,3,GT_BATCH__JP__003.csv,pistachio_chocolate,pistachio chocolate,LOT1_RESTANT,sous-concept ou proche de concept V1
+JP,JP_003,3,GT_BATCH__JP__003.csv,pomegranate,pomegranate fruit,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_004,4,GT_BATCH__JP__004.csv,smoked_paprika,smoked paprika,LOT1_RESTANT,
+JP,JP_004,4,GT_BATCH__JP__004.csv,ube_halaya,ube halaya,LOT1_RESTANT,
+JP,JP_004,4,GT_BATCH__JP__004.csv,bergamot,bergamot,LOT1_RESTANT,
+JP,JP_004,4,GT_BATCH__JP__004.csv,black_garlic,black garlic,LOT1_RESTANT,
+JP,JP_004,4,GT_BATCH__JP__004.csv,black_lime,black lime food,LOT1_RESTANT,
+JP,JP_005,5,GT_BATCH__JP__005.csv,calamansi,calamansi,LOT1_RESTANT,
+JP,JP_005,5,GT_BATCH__JP__005.csv,cardamom,cardamom spice,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_005,5,GT_BATCH__JP__005.csv,dragon_fruit,dragon fruit,LOT1_RESTANT,
+JP,JP_005,5,GT_BATCH__JP__005.csv,elderflower,elderflower,LOT1_RESTANT,
+JP,JP_005,5,GT_BATCH__JP__005.csv,guava,guava,LOT1_RESTANT,
+JP,JP_006,6,GT_BATCH__JP__006.csv,jackfruit,jackfruit,LOT1_RESTANT,
+JP,JP_006,6,GT_BATCH__JP__006.csv,kumquat,kumquat,LOT1_RESTANT,
+JP,JP_006,6,GT_BATCH__JP__006.csv,pandan,pandan food,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_006,6,GT_BATCH__JP__006.csv,passion_fruit,passion fruit,LOT1_RESTANT,
+JP,JP_006,6,GT_BATCH__JP__006.csv,sakura,sakura food,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_007,7,GT_BATCH__JP__007.csv,shiso,shiso leaf,LOT1_RESTANT,
+JP,JP_007,7,GT_BATCH__JP__007.csv,tahini,tahini,LOT1_RESTANT,
+JP,JP_007,7,GT_BATCH__JP__007.csv,tamarind,tamarind,LOT1_RESTANT,
+JP,JP_007,7,GT_BATCH__JP__007.csv,brownie,brownie,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_007,7,GT_BATCH__JP__007.csv,cocoa,cocoa powder,LOT2_NOUVEAU,« cocoa powder » ne mesure pas tous les usages cacao
+JP,JP_008,8,GT_BATCH__JP__008.csv,cookie_dough,cookie dough,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_008,8,GT_BATCH__JP__008.csv,gingerbread,gingerbread,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_008,8,GT_BATCH__JP__008.csv,marshmallow,marshmallow,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_008,8,GT_BATCH__JP__008.csv,nougat,nougat,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_008,8,GT_BATCH__JP__008.csv,panna_cotta,panna cotta,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_009,9,GT_BATCH__JP__009.csv,praline,praline dessert,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_009,9,GT_BATCH__JP__009.csv,bulgogi,bulgogi,LOT1_RESTANT,
+JP,JP_009,9,GT_BATCH__JP__009.csv,furikake,furikake seasoning,LOT1_RESTANT,
+JP,JP_009,9,GT_BATCH__JP__009.csv,hibiscus,hibiscus tea,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_009,9,GT_BATCH__JP__009.csv,kombu,kombu seaweed,LOT1_RESTANT,
+JP,JP_010,10,GT_BATCH__JP__010.csv,nori,nori seaweed,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_010,10,GT_BATCH__JP__010.csv,pumpkin_spice,pumpkin spice,LOT1_RESTANT,
+JP,JP_010,10,GT_BATCH__JP__010.csv,ras_el_hanout,ras el hanout,LOT1_RESTANT,
+JP,JP_010,10,GT_BATCH__JP__010.csv,saffron,saffron spice,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_010,10,GT_BATCH__JP__010.csv,tom_yum,tom yum,LOT1_RESTANT,
+JP,JP_011,11,GT_BATCH__JP__011.csv,turmeric,turmeric food,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_011,11,GT_BATCH__JP__011.csv,wakame,wakame,LOT1_RESTANT,
+JP,JP_011,11,GT_BATCH__JP__011.csv,zaatar,zaatar,LOT1_RESTANT,
+JP,JP_011,11,GT_BATCH__JP__011.csv,almond,almond recipes,LOT2_NOUVEAU,« almond recipes » restreint à cuisine
+JP,JP_011,11,GT_BATCH__JP__011.csv,brown_sugar,brown sugar,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_012,12,GT_BATCH__JP__012.csv,cashew,cashew nut,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_012,12,GT_BATCH__JP__012.csv,cinnamon,cinnamon spice,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_012,12,GT_BATCH__JP__012.csv,ginger,ginger food,LOT2_NOUVEAU,"« ginger food » réduit ambiguïtés, mais sous-couvre"
+JP,JP_012,12,GT_BATCH__JP__012.csv,hazelnut,hazelnut,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_012,12,GT_BATCH__JP__012.csv,honey,honey food,LOT2_NOUVEAU,« honey food » peut sous-couvrir la demande; relecture conseillée
+JP,JP_013,13,GT_BATCH__JP__013.csv,lavender,lavender food,LOT2_NOUVEAU,"« lavender food » réduit jardinage/parfum, faible volume possible"
+JP,JP_013,13,GT_BATCH__JP__013.csv,maple,maple syrup,LOT2_NOUVEAU,« maple syrup » évite l’érable comme arbre/lieu
+JP,JP_013,13,GT_BATCH__JP__013.csv,peanut_butter,peanut butter,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_013,13,GT_BATCH__JP__013.csv,rosehip,rosehip tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_013,13,GT_BATCH__JP__013.csv,vanilla,vanilla flavor,LOT2_NOUVEAU,« vanilla flavor » restreint à contexte gustatif
+JP,JP_014,14,GT_BATCH__JP__014.csv,blackcurrant,blackcurrant,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_014,14,GT_BATCH__JP__014.csv,blueberry,blueberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_014,14,GT_BATCH__JP__014.csv,clementine,clementine fruit,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_014,14,GT_BATCH__JP__014.csv,coconut,coconut food,LOT2_NOUVEAU,"« coconut food » réduit ambiguïtés, mais sous-couvre"
+JP,JP_014,14,GT_BATCH__JP__014.csv,cranberry,cranberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_015,15,GT_BATCH__JP__015.csv,fig,fig fruit,LOT2_NOUVEAU,Mot anglais potentiellement ambigu; requête « fig fruit »
+JP,JP_015,15,GT_BATCH__JP__015.csv,lychee,lychee,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_015,15,GT_BATCH__JP__015.csv,mango,mango,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_015,15,GT_BATCH__JP__015.csv,peach,peach,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_015,15,GT_BATCH__JP__015.csv,raspberry,raspberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_016,16,GT_BATCH__JP__016.csv,watermelon,watermelon,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_016,16,GT_BATCH__JP__016.csv,baklava,baklava,LOT1_RESTANT,
+JP,JP_016,16,GT_BATCH__JP__016.csv,bubble_tea,bubble tea,LOT1_RESTANT,
+JP,JP_016,16,GT_BATCH__JP__016.csv,cheesecake,cheesecake,LOT1_RESTANT,
+JP,JP_016,16,GT_BATCH__JP__016.csv,churros,churros,LOT1_RESTANT,
+JP,JP_017,17,GT_BATCH__JP__017.csv,creme_brulee,creme brulee,LOT1_RESTANT,
+JP,JP_017,17,GT_BATCH__JP__017.csv,falafel,falafel,LOT1_RESTANT,
+JP,JP_017,17,GT_BATCH__JP__017.csv,halva,halva,LOT1_RESTANT,
+JP,JP_017,17,GT_BATCH__JP__017.csv,hummus,hummus,LOT1_RESTANT,
+JP,JP_017,17,GT_BATCH__JP__017.csv,pistachio_cream,pistachio cream,LOT1_RESTANT,sous-concept ou proche de concept V1
+JP,JP_018,18,GT_BATCH__JP__018.csv,salted_caramel,salted caramel,LOT1_RESTANT,
+JP,JP_018,18,GT_BATCH__JP__018.csv,shawarma,shawarma,LOT1_RESTANT,
+JP,JP_018,18,GT_BATCH__JP__018.csv,speculoos,speculoos,LOT1_RESTANT,
+JP,JP_018,18,GT_BATCH__JP__018.csv,taro,taro food,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_018,18,GT_BATCH__JP__018.csv,tiramisu,tiramisu,LOT1_RESTANT,
+JP,JP_019,19,GT_BATCH__JP__019.csv,avocado,avocado recipes,LOT2_NOUVEAU,« avocado recipes » non équivalent à tous les usages d’avocat
+JP,JP_019,19,GT_BATCH__JP__019.csv,black_bean,black beans,LOT2_NOUVEAU,« black beans » nourriture
+JP,JP_019,19,GT_BATCH__JP__019.csv,black_pepper,black pepper spice,LOT2_NOUVEAU,« black pepper spice » cible culinaires
+JP,JP_019,19,GT_BATCH__JP__019.csv,buckwheat,buckwheat,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_019,19,GT_BATCH__JP__019.csv,chickpea,chickpea recipes,LOT2_NOUVEAU,« chickpea recipes » sous-couvre les autres recherches
+JP,JP_020,20,GT_BATCH__JP__020.csv,harissa,harissa,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_020,20,GT_BATCH__JP__020.csv,lentil,lentil recipes,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_020,20,GT_BATCH__JP__020.csv,mushroom,mushroom recipes,LOT2_NOUVEAU,"« mushroom recipes » cible les recherches culinaires, couverture non exhaustive"
+JP,JP_020,20,GT_BATCH__JP__020.csv,pumpkin,pumpkin recipes,LOT2_NOUVEAU,« pumpkin recipes » ne mesure pas tous les usages du potiron
+JP,JP_020,20,GT_BATCH__JP__020.csv,quinoa,quinoa recipes,LOT2_NOUVEAU,« quinoa recipes » sous-couvre les mentions de quinoa
+JP,JP_021,21,GT_BATCH__JP__021.csv,star_anise,star anise spice,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_021,21,GT_BATCH__JP__021.csv,sweet_potato,sweet potato,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_021,21,GT_BATCH__JP__021.csv,tajin_seasoning,tajin seasoning,LOT2_NOUVEAU,Attention marque Tajín et tagine; vérifier sémantique locale
+JP,JP_021,21,GT_BATCH__JP__021.csv,black_tea,black tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_021,21,GT_BATCH__JP__021.csv,chamomile,chamomile tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_022,22,GT_BATCH__JP__022.csv,green_tea,green tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_022,22,GT_BATCH__JP__022.csv,oolong_tea,oolong tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+JP,JP_022,22,GT_BATCH__JP__022.csv,spirulina,spirulina food,LOT2_NOUVEAU,Requête alimentaire; risque de contenus supplémentation
+JP,JP_022,22,GT_BATCH__JP__022.csv,earl_grey,earl grey tea,LOT1_RESTANT,
+JP,JP_022,22,GT_BATCH__JP__022.csv,koji,koji fermentation,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_023,23,GT_BATCH__JP__023.csv,matcha_latte,matcha latte,LOT1_RESTANT,sous-concept ou proche de concept V1
+JP,JP_023,23,GT_BATCH__JP__023.csv,natto,natto,LOT1_RESTANT,
+JP,JP_023,23,GT_BATCH__JP__023.csv,rooibos,rooibos tea,LOT1_RESTANT,homonymie/contexte a verifier
+JP,JP_023,23,GT_BATCH__JP__023.csv,sourdough,sourdough,LOT1_RESTANT,
+JP,JP_023,23,GT_BATCH__JP__023.csv,tempeh,tempeh,LOT1_RESTANT,
+KR,KR_001,1,GT_BATCH__KR__001.csv,citrus_shikuwasa,shikuwasa citrus,LOT2_NOUVEAU,Faible volume possible hors Japon; translittérations multiples
+KR,KR_001,1,GT_BATCH__KR__001.csv,citrus_sudachi,sudachi citrus,LOT2_NOUVEAU,Faible volume possible hors Japon; terme local à vérifier
+KR,KR_001,1,GT_BATCH__KR__001.csv,konjac,konjac,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_001,1,GT_BATCH__KR__001.csv,lotus,lotus root,LOT2_NOUVEAU,« lotus root » plutôt que fleur/marque
+KR,KR_001,1,GT_BATCH__KR__001.csv,seaweed,edible seaweed,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_002,2,GT_BATCH__KR__002.csv,shiitake,shiitake,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_002,2,GT_BATCH__KR__002.csv,soy_sauce,soy sauce,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_002,2,GT_BATCH__KR__002.csv,tofu,tofu recipes,LOT2_NOUVEAU,« tofu recipes » sous-couvre les autres recherches
+KR,KR_002,2,GT_BATCH__KR__002.csv,truffle,truffle mushroom,LOT2_NOUVEAU,« truffle mushroom » exclut principalement les truffes chocolat
+KR,KR_002,2,GT_BATCH__KR__002.csv,ume,ume plum,LOT2_NOUVEAU,« ume plum » distingue le fruit du terme court
+KR,KR_003,3,GT_BATCH__KR__003.csv,wasabi,wasabi,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_003,3,GT_BATCH__KR__003.csv,date_fruit,medjool dates,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_003,3,GT_BATCH__KR__003.csv,papaya,papaya fruit,LOT1_RESTANT,
+KR,KR_003,3,GT_BATCH__KR__003.csv,pistachio_chocolate,pistachio chocolate,LOT1_RESTANT,sous-concept ou proche de concept V1
+KR,KR_003,3,GT_BATCH__KR__003.csv,pomegranate,pomegranate fruit,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_004,4,GT_BATCH__KR__004.csv,smoked_paprika,smoked paprika,LOT1_RESTANT,
+KR,KR_004,4,GT_BATCH__KR__004.csv,ube_halaya,ube halaya,LOT1_RESTANT,
+KR,KR_004,4,GT_BATCH__KR__004.csv,bergamot,bergamot,LOT1_RESTANT,
+KR,KR_004,4,GT_BATCH__KR__004.csv,black_garlic,black garlic,LOT1_RESTANT,
+KR,KR_004,4,GT_BATCH__KR__004.csv,black_lime,black lime food,LOT1_RESTANT,
+KR,KR_005,5,GT_BATCH__KR__005.csv,calamansi,calamansi,LOT1_RESTANT,
+KR,KR_005,5,GT_BATCH__KR__005.csv,cardamom,cardamom spice,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_005,5,GT_BATCH__KR__005.csv,dragon_fruit,dragon fruit,LOT1_RESTANT,
+KR,KR_005,5,GT_BATCH__KR__005.csv,elderflower,elderflower,LOT1_RESTANT,
+KR,KR_005,5,GT_BATCH__KR__005.csv,guava,guava,LOT1_RESTANT,
+KR,KR_006,6,GT_BATCH__KR__006.csv,jackfruit,jackfruit,LOT1_RESTANT,
+KR,KR_006,6,GT_BATCH__KR__006.csv,kumquat,kumquat,LOT1_RESTANT,
+KR,KR_006,6,GT_BATCH__KR__006.csv,pandan,pandan food,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_006,6,GT_BATCH__KR__006.csv,passion_fruit,passion fruit,LOT1_RESTANT,
+KR,KR_006,6,GT_BATCH__KR__006.csv,sakura,sakura food,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_007,7,GT_BATCH__KR__007.csv,shiso,shiso leaf,LOT1_RESTANT,
+KR,KR_007,7,GT_BATCH__KR__007.csv,tahini,tahini,LOT1_RESTANT,
+KR,KR_007,7,GT_BATCH__KR__007.csv,tamarind,tamarind,LOT1_RESTANT,
+KR,KR_007,7,GT_BATCH__KR__007.csv,brownie,brownie,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_007,7,GT_BATCH__KR__007.csv,cocoa,cocoa powder,LOT2_NOUVEAU,« cocoa powder » ne mesure pas tous les usages cacao
+KR,KR_008,8,GT_BATCH__KR__008.csv,cookie_dough,cookie dough,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_008,8,GT_BATCH__KR__008.csv,gingerbread,gingerbread,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_008,8,GT_BATCH__KR__008.csv,marshmallow,marshmallow,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_008,8,GT_BATCH__KR__008.csv,nougat,nougat,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_008,8,GT_BATCH__KR__008.csv,panna_cotta,panna cotta,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_009,9,GT_BATCH__KR__009.csv,praline,praline dessert,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_009,9,GT_BATCH__KR__009.csv,bulgogi,bulgogi,LOT1_RESTANT,
+KR,KR_009,9,GT_BATCH__KR__009.csv,furikake,furikake seasoning,LOT1_RESTANT,
+KR,KR_009,9,GT_BATCH__KR__009.csv,hibiscus,hibiscus tea,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_009,9,GT_BATCH__KR__009.csv,kombu,kombu seaweed,LOT1_RESTANT,
+KR,KR_010,10,GT_BATCH__KR__010.csv,nori,nori seaweed,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_010,10,GT_BATCH__KR__010.csv,pumpkin_spice,pumpkin spice,LOT1_RESTANT,
+KR,KR_010,10,GT_BATCH__KR__010.csv,ras_el_hanout,ras el hanout,LOT1_RESTANT,
+KR,KR_010,10,GT_BATCH__KR__010.csv,saffron,saffron spice,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_010,10,GT_BATCH__KR__010.csv,tom_yum,tom yum,LOT1_RESTANT,
+KR,KR_011,11,GT_BATCH__KR__011.csv,turmeric,turmeric food,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_011,11,GT_BATCH__KR__011.csv,wakame,wakame,LOT1_RESTANT,
+KR,KR_011,11,GT_BATCH__KR__011.csv,zaatar,zaatar,LOT1_RESTANT,
+KR,KR_011,11,GT_BATCH__KR__011.csv,almond,almond recipes,LOT2_NOUVEAU,« almond recipes » restreint à cuisine
+KR,KR_011,11,GT_BATCH__KR__011.csv,brown_sugar,brown sugar,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_012,12,GT_BATCH__KR__012.csv,cashew,cashew nut,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_012,12,GT_BATCH__KR__012.csv,cinnamon,cinnamon spice,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_012,12,GT_BATCH__KR__012.csv,ginger,ginger food,LOT2_NOUVEAU,"« ginger food » réduit ambiguïtés, mais sous-couvre"
+KR,KR_012,12,GT_BATCH__KR__012.csv,hazelnut,hazelnut,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_012,12,GT_BATCH__KR__012.csv,honey,honey food,LOT2_NOUVEAU,« honey food » peut sous-couvrir la demande; relecture conseillée
+KR,KR_013,13,GT_BATCH__KR__013.csv,lavender,lavender food,LOT2_NOUVEAU,"« lavender food » réduit jardinage/parfum, faible volume possible"
+KR,KR_013,13,GT_BATCH__KR__013.csv,maple,maple syrup,LOT2_NOUVEAU,« maple syrup » évite l’érable comme arbre/lieu
+KR,KR_013,13,GT_BATCH__KR__013.csv,peanut_butter,peanut butter,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_013,13,GT_BATCH__KR__013.csv,rosehip,rosehip tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_013,13,GT_BATCH__KR__013.csv,vanilla,vanilla flavor,LOT2_NOUVEAU,« vanilla flavor » restreint à contexte gustatif
+KR,KR_014,14,GT_BATCH__KR__014.csv,blackcurrant,blackcurrant,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_014,14,GT_BATCH__KR__014.csv,blueberry,blueberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_014,14,GT_BATCH__KR__014.csv,clementine,clementine fruit,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_014,14,GT_BATCH__KR__014.csv,coconut,coconut food,LOT2_NOUVEAU,"« coconut food » réduit ambiguïtés, mais sous-couvre"
+KR,KR_014,14,GT_BATCH__KR__014.csv,cranberry,cranberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_015,15,GT_BATCH__KR__015.csv,fig,fig fruit,LOT2_NOUVEAU,Mot anglais potentiellement ambigu; requête « fig fruit »
+KR,KR_015,15,GT_BATCH__KR__015.csv,lychee,lychee,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_015,15,GT_BATCH__KR__015.csv,mango,mango,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_015,15,GT_BATCH__KR__015.csv,peach,peach,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_015,15,GT_BATCH__KR__015.csv,raspberry,raspberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_016,16,GT_BATCH__KR__016.csv,watermelon,watermelon,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_016,16,GT_BATCH__KR__016.csv,baklava,baklava,LOT1_RESTANT,
+KR,KR_016,16,GT_BATCH__KR__016.csv,bubble_tea,bubble tea,LOT1_RESTANT,
+KR,KR_016,16,GT_BATCH__KR__016.csv,cheesecake,cheesecake,LOT1_RESTANT,
+KR,KR_016,16,GT_BATCH__KR__016.csv,churros,churros,LOT1_RESTANT,
+KR,KR_017,17,GT_BATCH__KR__017.csv,creme_brulee,creme brulee,LOT1_RESTANT,
+KR,KR_017,17,GT_BATCH__KR__017.csv,falafel,falafel,LOT1_RESTANT,
+KR,KR_017,17,GT_BATCH__KR__017.csv,halva,halva,LOT1_RESTANT,
+KR,KR_017,17,GT_BATCH__KR__017.csv,hummus,hummus,LOT1_RESTANT,
+KR,KR_017,17,GT_BATCH__KR__017.csv,pistachio_cream,pistachio cream,LOT1_RESTANT,sous-concept ou proche de concept V1
+KR,KR_018,18,GT_BATCH__KR__018.csv,salted_caramel,salted caramel,LOT1_RESTANT,
+KR,KR_018,18,GT_BATCH__KR__018.csv,shawarma,shawarma,LOT1_RESTANT,
+KR,KR_018,18,GT_BATCH__KR__018.csv,speculoos,speculoos,LOT1_RESTANT,
+KR,KR_018,18,GT_BATCH__KR__018.csv,taro,taro food,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_018,18,GT_BATCH__KR__018.csv,tiramisu,tiramisu,LOT1_RESTANT,
+KR,KR_019,19,GT_BATCH__KR__019.csv,avocado,avocado recipes,LOT2_NOUVEAU,« avocado recipes » non équivalent à tous les usages d’avocat
+KR,KR_019,19,GT_BATCH__KR__019.csv,black_bean,black beans,LOT2_NOUVEAU,« black beans » nourriture
+KR,KR_019,19,GT_BATCH__KR__019.csv,black_pepper,black pepper spice,LOT2_NOUVEAU,« black pepper spice » cible culinaires
+KR,KR_019,19,GT_BATCH__KR__019.csv,buckwheat,buckwheat,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_019,19,GT_BATCH__KR__019.csv,chickpea,chickpea recipes,LOT2_NOUVEAU,« chickpea recipes » sous-couvre les autres recherches
+KR,KR_020,20,GT_BATCH__KR__020.csv,harissa,harissa,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_020,20,GT_BATCH__KR__020.csv,lentil,lentil recipes,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_020,20,GT_BATCH__KR__020.csv,mushroom,mushroom recipes,LOT2_NOUVEAU,"« mushroom recipes » cible les recherches culinaires, couverture non exhaustive"
+KR,KR_020,20,GT_BATCH__KR__020.csv,pumpkin,pumpkin recipes,LOT2_NOUVEAU,« pumpkin recipes » ne mesure pas tous les usages du potiron
+KR,KR_020,20,GT_BATCH__KR__020.csv,quinoa,quinoa recipes,LOT2_NOUVEAU,« quinoa recipes » sous-couvre les mentions de quinoa
+KR,KR_021,21,GT_BATCH__KR__021.csv,star_anise,star anise spice,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_021,21,GT_BATCH__KR__021.csv,sweet_potato,sweet potato,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_021,21,GT_BATCH__KR__021.csv,tajin_seasoning,tajin seasoning,LOT2_NOUVEAU,Attention marque Tajín et tagine; vérifier sémantique locale
+KR,KR_021,21,GT_BATCH__KR__021.csv,black_tea,black tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_021,21,GT_BATCH__KR__021.csv,chamomile,chamomile tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_022,22,GT_BATCH__KR__022.csv,green_tea,green tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_022,22,GT_BATCH__KR__022.csv,oolong_tea,oolong tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+KR,KR_022,22,GT_BATCH__KR__022.csv,spirulina,spirulina food,LOT2_NOUVEAU,Requête alimentaire; risque de contenus supplémentation
+KR,KR_022,22,GT_BATCH__KR__022.csv,earl_grey,earl grey tea,LOT1_RESTANT,
+KR,KR_022,22,GT_BATCH__KR__022.csv,koji,koji fermentation,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_023,23,GT_BATCH__KR__023.csv,matcha_latte,matcha latte,LOT1_RESTANT,sous-concept ou proche de concept V1
+KR,KR_023,23,GT_BATCH__KR__023.csv,natto,natto,LOT1_RESTANT,
+KR,KR_023,23,GT_BATCH__KR__023.csv,rooibos,rooibos tea,LOT1_RESTANT,homonymie/contexte a verifier
+KR,KR_023,23,GT_BATCH__KR__023.csv,sourdough,sourdough,LOT1_RESTANT,
+KR,KR_023,23,GT_BATCH__KR__023.csv,tempeh,tempeh,LOT1_RESTANT,
+AE,AE_001,1,GT_BATCH__AE__001.csv,citrus_shikuwasa,shikuwasa citrus,LOT2_NOUVEAU,Faible volume possible hors Japon; translittérations multiples
+AE,AE_001,1,GT_BATCH__AE__001.csv,citrus_sudachi,sudachi citrus,LOT2_NOUVEAU,Faible volume possible hors Japon; terme local à vérifier
+AE,AE_001,1,GT_BATCH__AE__001.csv,konjac,konjac,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_001,1,GT_BATCH__AE__001.csv,lotus,lotus root,LOT2_NOUVEAU,« lotus root » plutôt que fleur/marque
+AE,AE_001,1,GT_BATCH__AE__001.csv,seaweed,edible seaweed,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_002,2,GT_BATCH__AE__002.csv,shiitake,shiitake,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_002,2,GT_BATCH__AE__002.csv,soy_sauce,soy sauce,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_002,2,GT_BATCH__AE__002.csv,tofu,tofu recipes,LOT2_NOUVEAU,« tofu recipes » sous-couvre les autres recherches
+AE,AE_002,2,GT_BATCH__AE__002.csv,truffle,truffle mushroom,LOT2_NOUVEAU,« truffle mushroom » exclut principalement les truffes chocolat
+AE,AE_002,2,GT_BATCH__AE__002.csv,ume,ume plum,LOT2_NOUVEAU,« ume plum » distingue le fruit du terme court
+AE,AE_003,3,GT_BATCH__AE__003.csv,wasabi,wasabi,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_003,3,GT_BATCH__AE__003.csv,date_fruit,medjool dates,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_003,3,GT_BATCH__AE__003.csv,papaya,papaya fruit,LOT1_RESTANT,
+AE,AE_003,3,GT_BATCH__AE__003.csv,pistachio_chocolate,pistachio chocolate,LOT1_RESTANT,sous-concept ou proche de concept V1
+AE,AE_003,3,GT_BATCH__AE__003.csv,pomegranate,pomegranate fruit,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_004,4,GT_BATCH__AE__004.csv,smoked_paprika,smoked paprika,LOT1_RESTANT,
+AE,AE_004,4,GT_BATCH__AE__004.csv,ube_halaya,ube halaya,LOT1_RESTANT,
+AE,AE_004,4,GT_BATCH__AE__004.csv,bergamot,bergamot,LOT1_RESTANT,
+AE,AE_004,4,GT_BATCH__AE__004.csv,black_garlic,black garlic,LOT1_RESTANT,
+AE,AE_004,4,GT_BATCH__AE__004.csv,black_lime,black lime food,LOT1_RESTANT,
+AE,AE_005,5,GT_BATCH__AE__005.csv,calamansi,calamansi,LOT1_RESTANT,
+AE,AE_005,5,GT_BATCH__AE__005.csv,cardamom,cardamom spice,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_005,5,GT_BATCH__AE__005.csv,dragon_fruit,dragon fruit,LOT1_RESTANT,
+AE,AE_005,5,GT_BATCH__AE__005.csv,elderflower,elderflower,LOT1_RESTANT,
+AE,AE_005,5,GT_BATCH__AE__005.csv,guava,guava,LOT1_RESTANT,
+AE,AE_006,6,GT_BATCH__AE__006.csv,jackfruit,jackfruit,LOT1_RESTANT,
+AE,AE_006,6,GT_BATCH__AE__006.csv,kumquat,kumquat,LOT1_RESTANT,
+AE,AE_006,6,GT_BATCH__AE__006.csv,pandan,pandan food,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_006,6,GT_BATCH__AE__006.csv,passion_fruit,passion fruit,LOT1_RESTANT,
+AE,AE_006,6,GT_BATCH__AE__006.csv,sakura,sakura food,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_007,7,GT_BATCH__AE__007.csv,shiso,shiso leaf,LOT1_RESTANT,
+AE,AE_007,7,GT_BATCH__AE__007.csv,tahini,tahini,LOT1_RESTANT,
+AE,AE_007,7,GT_BATCH__AE__007.csv,tamarind,tamarind,LOT1_RESTANT,
+AE,AE_007,7,GT_BATCH__AE__007.csv,brownie,brownie,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_007,7,GT_BATCH__AE__007.csv,cocoa,cocoa powder,LOT2_NOUVEAU,« cocoa powder » ne mesure pas tous les usages cacao
+AE,AE_008,8,GT_BATCH__AE__008.csv,cookie_dough,cookie dough,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_008,8,GT_BATCH__AE__008.csv,gingerbread,gingerbread,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_008,8,GT_BATCH__AE__008.csv,marshmallow,marshmallow,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_008,8,GT_BATCH__AE__008.csv,nougat,nougat,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_008,8,GT_BATCH__AE__008.csv,panna_cotta,panna cotta,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_009,9,GT_BATCH__AE__009.csv,praline,praline dessert,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_009,9,GT_BATCH__AE__009.csv,bulgogi,bulgogi,LOT1_RESTANT,
+AE,AE_009,9,GT_BATCH__AE__009.csv,furikake,furikake seasoning,LOT1_RESTANT,
+AE,AE_009,9,GT_BATCH__AE__009.csv,hibiscus,hibiscus tea,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_009,9,GT_BATCH__AE__009.csv,kombu,kombu seaweed,LOT1_RESTANT,
+AE,AE_010,10,GT_BATCH__AE__010.csv,nori,nori seaweed,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_010,10,GT_BATCH__AE__010.csv,pumpkin_spice,pumpkin spice,LOT1_RESTANT,
+AE,AE_010,10,GT_BATCH__AE__010.csv,ras_el_hanout,ras el hanout,LOT1_RESTANT,
+AE,AE_010,10,GT_BATCH__AE__010.csv,saffron,saffron spice,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_010,10,GT_BATCH__AE__010.csv,tom_yum,tom yum,LOT1_RESTANT,
+AE,AE_011,11,GT_BATCH__AE__011.csv,turmeric,turmeric food,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_011,11,GT_BATCH__AE__011.csv,wakame,wakame,LOT1_RESTANT,
+AE,AE_011,11,GT_BATCH__AE__011.csv,zaatar,zaatar,LOT1_RESTANT,
+AE,AE_011,11,GT_BATCH__AE__011.csv,almond,almond recipes,LOT2_NOUVEAU,« almond recipes » restreint à cuisine
+AE,AE_011,11,GT_BATCH__AE__011.csv,brown_sugar,brown sugar,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_012,12,GT_BATCH__AE__012.csv,cashew,cashew nut,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_012,12,GT_BATCH__AE__012.csv,cinnamon,cinnamon spice,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_012,12,GT_BATCH__AE__012.csv,ginger,ginger food,LOT2_NOUVEAU,"« ginger food » réduit ambiguïtés, mais sous-couvre"
+AE,AE_012,12,GT_BATCH__AE__012.csv,hazelnut,hazelnut,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_012,12,GT_BATCH__AE__012.csv,honey,honey food,LOT2_NOUVEAU,« honey food » peut sous-couvrir la demande; relecture conseillée
+AE,AE_013,13,GT_BATCH__AE__013.csv,lavender,lavender food,LOT2_NOUVEAU,"« lavender food » réduit jardinage/parfum, faible volume possible"
+AE,AE_013,13,GT_BATCH__AE__013.csv,maple,maple syrup,LOT2_NOUVEAU,« maple syrup » évite l’érable comme arbre/lieu
+AE,AE_013,13,GT_BATCH__AE__013.csv,peanut_butter,peanut butter,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_013,13,GT_BATCH__AE__013.csv,rosehip,rosehip tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_013,13,GT_BATCH__AE__013.csv,vanilla,vanilla flavor,LOT2_NOUVEAU,« vanilla flavor » restreint à contexte gustatif
+AE,AE_014,14,GT_BATCH__AE__014.csv,blackcurrant,blackcurrant,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_014,14,GT_BATCH__AE__014.csv,blueberry,blueberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_014,14,GT_BATCH__AE__014.csv,clementine,clementine fruit,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_014,14,GT_BATCH__AE__014.csv,coconut,coconut food,LOT2_NOUVEAU,"« coconut food » réduit ambiguïtés, mais sous-couvre"
+AE,AE_014,14,GT_BATCH__AE__014.csv,cranberry,cranberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_015,15,GT_BATCH__AE__015.csv,fig,fig fruit,LOT2_NOUVEAU,Mot anglais potentiellement ambigu; requête « fig fruit »
+AE,AE_015,15,GT_BATCH__AE__015.csv,lychee,lychee,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_015,15,GT_BATCH__AE__015.csv,mango,mango,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_015,15,GT_BATCH__AE__015.csv,peach,peach,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_015,15,GT_BATCH__AE__015.csv,raspberry,raspberry,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_016,16,GT_BATCH__AE__016.csv,watermelon,watermelon,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_016,16,GT_BATCH__AE__016.csv,baklava,baklava,LOT1_RESTANT,
+AE,AE_016,16,GT_BATCH__AE__016.csv,bubble_tea,bubble tea,LOT1_RESTANT,
+AE,AE_016,16,GT_BATCH__AE__016.csv,cheesecake,cheesecake,LOT1_RESTANT,
+AE,AE_016,16,GT_BATCH__AE__016.csv,churros,churros,LOT1_RESTANT,
+AE,AE_017,17,GT_BATCH__AE__017.csv,creme_brulee,creme brulee,LOT1_RESTANT,
+AE,AE_017,17,GT_BATCH__AE__017.csv,falafel,falafel,LOT1_RESTANT,
+AE,AE_017,17,GT_BATCH__AE__017.csv,halva,halva,LOT1_RESTANT,
+AE,AE_017,17,GT_BATCH__AE__017.csv,hummus,hummus,LOT1_RESTANT,
+AE,AE_017,17,GT_BATCH__AE__017.csv,pistachio_cream,pistachio cream,LOT1_RESTANT,sous-concept ou proche de concept V1
+AE,AE_018,18,GT_BATCH__AE__018.csv,salted_caramel,salted caramel,LOT1_RESTANT,
+AE,AE_018,18,GT_BATCH__AE__018.csv,shawarma,shawarma,LOT1_RESTANT,
+AE,AE_018,18,GT_BATCH__AE__018.csv,speculoos,speculoos,LOT1_RESTANT,
+AE,AE_018,18,GT_BATCH__AE__018.csv,taro,taro food,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_018,18,GT_BATCH__AE__018.csv,tiramisu,tiramisu,LOT1_RESTANT,
+AE,AE_019,19,GT_BATCH__AE__019.csv,avocado,avocado recipes,LOT2_NOUVEAU,« avocado recipes » non équivalent à tous les usages d’avocat
+AE,AE_019,19,GT_BATCH__AE__019.csv,black_bean,black beans,LOT2_NOUVEAU,« black beans » nourriture
+AE,AE_019,19,GT_BATCH__AE__019.csv,black_pepper,black pepper spice,LOT2_NOUVEAU,« black pepper spice » cible culinaires
+AE,AE_019,19,GT_BATCH__AE__019.csv,buckwheat,buckwheat,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_019,19,GT_BATCH__AE__019.csv,chickpea,chickpea recipes,LOT2_NOUVEAU,« chickpea recipes » sous-couvre les autres recherches
+AE,AE_020,20,GT_BATCH__AE__020.csv,harissa,harissa,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_020,20,GT_BATCH__AE__020.csv,lentil,lentil recipes,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_020,20,GT_BATCH__AE__020.csv,mushroom,mushroom recipes,LOT2_NOUVEAU,"« mushroom recipes » cible les recherches culinaires, couverture non exhaustive"
+AE,AE_020,20,GT_BATCH__AE__020.csv,pumpkin,pumpkin recipes,LOT2_NOUVEAU,« pumpkin recipes » ne mesure pas tous les usages du potiron
+AE,AE_020,20,GT_BATCH__AE__020.csv,quinoa,quinoa recipes,LOT2_NOUVEAU,« quinoa recipes » sous-couvre les mentions de quinoa
+AE,AE_021,21,GT_BATCH__AE__021.csv,star_anise,star anise spice,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_021,21,GT_BATCH__AE__021.csv,sweet_potato,sweet potato,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_021,21,GT_BATCH__AE__021.csv,tajin_seasoning,tajin seasoning,LOT2_NOUVEAU,Attention marque Tajín et tagine; vérifier sémantique locale
+AE,AE_021,21,GT_BATCH__AE__021.csv,black_tea,black tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_021,21,GT_BATCH__AE__021.csv,chamomile,chamomile tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_022,22,GT_BATCH__AE__022.csv,green_tea,green tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_022,22,GT_BATCH__AE__022.csv,oolong_tea,oolong tea,LOT2_NOUVEAU,Requête indicative EN; vérifier interprétation locale/volume
+AE,AE_022,22,GT_BATCH__AE__022.csv,spirulina,spirulina food,LOT2_NOUVEAU,Requête alimentaire; risque de contenus supplémentation
+AE,AE_022,22,GT_BATCH__AE__022.csv,earl_grey,earl grey tea,LOT1_RESTANT,
+AE,AE_022,22,GT_BATCH__AE__022.csv,koji,koji fermentation,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_023,23,GT_BATCH__AE__023.csv,matcha_latte,matcha latte,LOT1_RESTANT,sous-concept ou proche de concept V1
+AE,AE_023,23,GT_BATCH__AE__023.csv,natto,natto,LOT1_RESTANT,
+AE,AE_023,23,GT_BATCH__AE__023.csv,rooibos,rooibos tea,LOT1_RESTANT,homonymie/contexte a verifier
+AE,AE_023,23,GT_BATCH__AE__023.csv,sourdough,sourdough,LOT1_RESTANT,
+AE,AE_023,23,GT_BATCH__AE__023.csv,tempeh,tempeh,LOT1_RESTANT,

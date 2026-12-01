@@ -1,0 +1,116 @@
+﻿topic_id,label,lot,query,group,source_id,source_status,risk,state
+koji,Koji,LOT1_RESTANT,koji fermentation,thes_fermentations,FLV_KOJI,JAPAN_V2_CURATED_SHARED,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+tempeh,Tempeh,LOT1_RESTANT,tempeh,thes_fermentations,FLV_TEMPEH,JAPAN_V2_CURATED_SHARED,,NOT_VERIFIED_NEW_CSV
+natto,Natto,LOT1_RESTANT,natto,thes_fermentations,FLV_NATTO,JAPAN_V2_CURATED_SHARED,,NOT_VERIFIED_NEW_CSV
+sourdough,Sourdough,LOT1_RESTANT,sourdough,thes_fermentations,FLV_SOURDOUGH,JAPAN_V2_CURATED_SHARED,,NOT_VERIFIED_NEW_CSV
+rooibos,Rooibos,LOT1_RESTANT,rooibos tea,thes_fermentations,FLV_ROOIBOS,OFF_V2_CURATED_EXTENSION,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+earl_grey,Earl Grey,LOT1_RESTANT,earl grey tea,thes_fermentations,FLV_EARL_GREY,JAPAN_V2_CURATED_SHARED,,NOT_VERIFIED_NEW_CSV
+matcha_latte,Matcha Latte,LOT1_RESTANT,matcha latte,thes_fermentations,FLV_MATCHA_LATTE,OFF_V2_CURATED_EXTENSION,sous-concept ou proche de concept V1,NOT_VERIFIED_NEW_CSV
+pandan,Pandan,LOT1_RESTANT,pandan food,botaniques_fruits,FLV_PANDAN,JAPAN_V2_CURATED_SHARED,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+shiso,Shiso,LOT1_RESTANT,shiso leaf,botaniques_fruits,FLV_SHISO,JAPAN_V2_CURATED_SHARED,,NOT_VERIFIED_NEW_CSV
+tahini,Tahini,LOT1_RESTANT,tahini,botaniques_fruits,FLV_TAHINI,JAPAN_V2_CURATED_SHARED,,NOT_VERIFIED_NEW_CSV
+jackfruit,Jackfruit,LOT1_RESTANT,jackfruit,botaniques_fruits,FLV_JACKFRUIT,JAPAN_V2_CURATED_SHARED,,NOT_VERIFIED_NEW_CSV
+black_garlic,Black Garlic,LOT1_RESTANT,black garlic,botaniques_fruits,FLV_BLACK_GARLIC,JAPAN_V2_CURATED_SHARED,,NOT_VERIFIED_NEW_CSV
+sakura,Sakura,LOT1_RESTANT,sakura food,botaniques_fruits,FLV_SAKURA,JAPAN_V2_CURATED_SHARED,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+calamansi,Calamansi,LOT1_RESTANT,calamansi,botaniques_fruits,FLV_CALAMANSI,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+bergamot,Bergamot,LOT1_RESTANT,bergamot,botaniques_fruits,FLV_BERGAMOT,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+elderflower,Elderflower,LOT1_RESTANT,elderflower,botaniques_fruits,FLV_ELDERFLOWER,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+dragon_fruit,Dragon Fruit,LOT1_RESTANT,dragon fruit,botaniques_fruits,FLV_DRAGON_FRUIT,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+guava,Guava,LOT1_RESTANT,guava,botaniques_fruits,FLV_GUAVA,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+passion_fruit,Passion Fruit,LOT1_RESTANT,passion fruit,botaniques_fruits,FLV_PASSION_FRUIT,JAPAN_V2_CURATED_SHARED,,NOT_VERIFIED_NEW_CSV
+kumquat,Kumquat,LOT1_RESTANT,kumquat,botaniques_fruits,FLV_KUMQUAT,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+black_lime,Black Lime,LOT1_RESTANT,black lime food,botaniques_fruits,FLV_BLACK_LIME,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+tamarind,Tamarind,LOT1_RESTANT,tamarind,botaniques_fruits,FLV_TAMARIND,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+cardamom,Cardamom,LOT1_RESTANT,cardamom spice,botaniques_fruits,FLV_CARDAMOM,OFF_V2_CURATED_EXTENSION,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+turmeric,Turmeric,LOT1_RESTANT,turmeric food,epices_asie_marches,FLV_TURMERIC,OFF_V2_CURATED_EXTENSION,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+saffron,Saffron,LOT1_RESTANT,saffron spice,epices_asie_marches,FLV_SAFFRON,OFF_V2_CURATED_EXTENSION,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+furikake,Furikake,LOT1_RESTANT,furikake seasoning,epices_asie_marches,FLV_FURIKAKE,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+nori,Nori,LOT1_RESTANT,nori seaweed,epices_asie_marches,FLV_NORI,OFF_V2_CURATED_EXTENSION,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+wakame,Wakame,LOT1_RESTANT,wakame,epices_asie_marches,FLV_WAKAME,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+kombu,Kombu,LOT1_RESTANT,kombu seaweed,epices_asie_marches,FLV_KOMBU,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+bulgogi,Bulgogi,LOT1_RESTANT,bulgogi,epices_asie_marches,FLV_BULGOGI,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+tom_yum,Tom Yum,LOT1_RESTANT,tom yum,epices_asie_marches,FLV_TOM_YUM,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+zaatar,Zaatar,LOT1_RESTANT,zaatar,epices_asie_marches,FLV_ZAATAR,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+ras_el_hanout,Ras El Hanout,LOT1_RESTANT,ras el hanout,epices_asie_marches,FLV_RAS_EL_HANOUT,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+hibiscus,Hibiscus,LOT1_RESTANT,hibiscus tea,epices_asie_marches,FLV_HIBISCUS,JAPAN_V2_CURATED_SHARED,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+pumpkin_spice,Pumpkin Spice,LOT1_RESTANT,pumpkin spice,epices_asie_marches,FLV_PUMPKIN_SPICE,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+hummus,Hummus,LOT1_RESTANT,hummus,produits_recettes,FLV_HUMMUS,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+falafel,Falafel,LOT1_RESTANT,falafel,produits_recettes,FLV_FALAFEL,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+shawarma,Shawarma,LOT1_RESTANT,shawarma,produits_recettes,FLV_SHAWARMA,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+baklava,Baklava,LOT1_RESTANT,baklava,produits_recettes,FLV_BAKLAVA,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+halva,Halva,LOT1_RESTANT,halva,produits_recettes,FLV_HALVA,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+bubble_tea,Bubble Tea,LOT1_RESTANT,bubble tea,produits_recettes,FLV_BUBBLE_TEA,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+taro,Taro,LOT1_RESTANT,taro food,produits_recettes,FLV_TARO,OFF_V2_CURATED_EXTENSION,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+speculoos,Speculoos,LOT1_RESTANT,speculoos,produits_recettes,FLV_SPECULOOS,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+salted_caramel,Salted Caramel,LOT1_RESTANT,salted caramel,produits_recettes,FLV_SALTED_CARAMEL,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+tiramisu,Tiramisu,LOT1_RESTANT,tiramisu,produits_recettes,FLV_TIRAMISU,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+cheesecake,Cheesecake,LOT1_RESTANT,cheesecake,produits_recettes,FLV_CHEESECAKE,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+churros,Churros,LOT1_RESTANT,churros,produits_recettes,FLV_CHURROS,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+creme_brulee,Creme Brulee,LOT1_RESTANT,creme brulee,produits_recettes,FLV_CREME_BRULEE,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+pistachio_cream,Pistachio Cream,LOT1_RESTANT,pistachio cream,produits_recettes,FLV_PISTACHIO_CREAM,OFF_V2_CURATED_EXTENSION,sous-concept ou proche de concept V1,NOT_VERIFIED_NEW_CSV
+ube_halaya,Ube Halaya,LOT1_RESTANT,ube halaya,autres_signaux,FLV_UBE_HALAYA,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+pistachio_chocolate,Pistachio Chocolate,LOT1_RESTANT,pistachio chocolate,autres_signaux,FLV_PISTACHIO_CHOCOLATE,OFF_V2_CURATED_EXTENSION,sous-concept ou proche de concept V1,NOT_VERIFIED_NEW_CSV
+papaya,Papaya,LOT1_RESTANT,papaya fruit,autres_signaux,FLV_PAPAYA,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+date_fruit,Date Fruit,LOT1_RESTANT,medjool dates,autres_signaux,FLV_DATE_FRUIT,OFF_V2_CURATED_EXTENSION,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+smoked_paprika,Smoked Paprika,LOT1_RESTANT,smoked paprika,autres_signaux,FLV_SMOKED_PAPRIKA,OFF_V2_CURATED_EXTENSION,,NOT_VERIFIED_NEW_CSV
+pomegranate,Pomegranate,LOT1_RESTANT,pomegranate fruit,autres_signaux,FLV_POMEGRANATE,JAPAN_V2_CURATED_SHARED,homonymie/contexte a verifier,NOT_VERIFIED_NEW_CSV
+mango,Mango,LOT2_NOUVEAU,mango,fruit,FLV_MANGO,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+lychee,Lychee,LOT2_NOUVEAU,lychee,fruit,FLV_LYCHEE,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+coconut,Coconut,LOT2_NOUVEAU,coconut food,fruit,FLV_COCONUT,JAPAN_V2_CURATED_SHARED,"« coconut food » réduit ambiguïtés, mais sous-couvre",NOT_COLLECTED
+blueberry,Blueberry,LOT2_NOUVEAU,blueberry,fruit,FLV_BLUEBERRY,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+raspberry,Raspberry,LOT2_NOUVEAU,raspberry,fruit,FLV_RASPBERRY,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+peach,Peach,LOT2_NOUVEAU,peach,fruit,FLV_PEACH,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+watermelon,Watermelon,LOT2_NOUVEAU,watermelon,fruit,FLV_WATERMELON,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+fig,Fig,LOT2_NOUVEAU,fig fruit,fruit,FLV_FIG,JAPAN_V2_CURATED_SHARED,Mot anglais potentiellement ambigu; requête « fig fruit »,NOT_COLLECTED
+cranberry,Cranberry,LOT2_NOUVEAU,cranberry,fruit,FLV_CRANBERRY,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+blackcurrant,Blackcurrant,LOT2_NOUVEAU,blackcurrant,fruit,FLV_BLACKCURRANT,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+clementine,Clementine,LOT2_NOUVEAU,clementine fruit,fruit,FLV_CLEMENTINE,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+vanilla,Vanilla,LOT2_NOUVEAU,vanilla flavor,flavor_or_ingredient,FLV_VANILLA,JAPAN_V2_CURATED_SHARED,« vanilla flavor » restreint à contexte gustatif,NOT_COLLECTED
+cinnamon,Cinnamon,LOT2_NOUVEAU,cinnamon spice,flavor_or_ingredient,FLV_CINNAMON,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+ginger,Ginger,LOT2_NOUVEAU,ginger food,flavor_or_ingredient,FLV_GINGER,JAPAN_V2_CURATED_SHARED,"« ginger food » réduit ambiguïtés, mais sous-couvre",NOT_COLLECTED
+lavender,Lavender,LOT2_NOUVEAU,lavender food,flavor_or_ingredient,FLV_LAVENDER,JAPAN_V2_CURATED_SHARED,"« lavender food » réduit jardinage/parfum, faible volume possible",NOT_COLLECTED
+hazelnut,Hazelnut,LOT2_NOUVEAU,hazelnut,flavor_or_ingredient,FLV_HAZELNUT,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+almond,Almond,LOT2_NOUVEAU,almond recipes,flavor_or_ingredient,FLV_ALMOND,JAPAN_V2_CURATED_SHARED,« almond recipes » restreint à cuisine,NOT_COLLECTED
+cashew,Cashew,LOT2_NOUVEAU,cashew nut,flavor_or_ingredient,FLV_CASHEW,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+peanut_butter,Peanut Butter,LOT2_NOUVEAU,peanut butter,flavor_or_ingredient,FLV_PEANUT_BUTTER,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+rosehip,Rosehip,LOT2_NOUVEAU,rosehip tea,flavor_or_ingredient,FLV_ROSEHIP,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+honey,Honey,LOT2_NOUVEAU,honey food,flavor_or_ingredient,FLV_HONEY,JAPAN_V2_CURATED_SHARED,« honey food » peut sous-couvrir la demande; relecture conseillée,NOT_COLLECTED
+maple,Maple,LOT2_NOUVEAU,maple syrup,flavor_or_ingredient,FLV_MAPLE,JAPAN_V2_CURATED_SHARED,« maple syrup » évite l’érable comme arbre/lieu,NOT_COLLECTED
+brown_sugar,Brown Sugar,LOT2_NOUVEAU,brown sugar,flavor_or_ingredient,FLV_BROWN_SUGAR,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+green_tea,Green Tea,LOT2_NOUVEAU,green tea,tea_herbs,FLV_GREEN_TEA,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+black_tea,Black Tea,LOT2_NOUVEAU,black tea,tea_herbs,FLV_BLACK_TEA,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+oolong_tea,Oolong Tea,LOT2_NOUVEAU,oolong tea,tea_herbs,FLV_OOLONG_TEA,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+chamomile,Chamomile,LOT2_NOUVEAU,chamomile tea,tea_herbs,FLV_CHAMOMILE,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+spirulina,Spirulina,LOT2_NOUVEAU,spirulina food,tea_herbs,FLV_SPIRULINA,JAPAN_V2_CURATED_SHARED,Requête alimentaire; risque de contenus supplémentation,NOT_COLLECTED
+truffle,Truffle,LOT2_NOUVEAU,truffle mushroom,asian_flavors,FLV_TRUFFLE,JAPAN_V2_CURATED_SHARED,« truffle mushroom » exclut principalement les truffes chocolat,NOT_COLLECTED
+wasabi,Wasabi,LOT2_NOUVEAU,wasabi,asian_flavors,FLV_WASABI,JAPAN_V2_CURATED_SHARED,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+ume,Ume,LOT2_NOUVEAU,ume plum,asian_flavors,FLV_UME,JAPAN_V2_CURATED_SHARED,« ume plum » distingue le fruit du terme court,NOT_COLLECTED
+citrus_sudachi,Citrus Sudachi,LOT2_NOUVEAU,sudachi citrus,asian_flavors,FLV_CITRUS_SUDACHI,JAPAN_V2_CURATED_SHARED,Faible volume possible hors Japon; terme local à vérifier,NOT_COLLECTED
+citrus_shikuwasa,Citrus Shikuwasa,LOT2_NOUVEAU,shikuwasa citrus,asian_flavors,FLV_CITRUS_SHIKUWASA,JAPAN_V2_CURATED_SHARED,Faible volume possible hors Japon; translittérations multiples,NOT_COLLECTED
+quinoa,Quinoa,LOT2_NOUVEAU,quinoa recipes,savory_and_staples,FLV_QUINOA,OFF_V2_CURATED_EXTENSION,« quinoa recipes » sous-couvre les mentions de quinoa,NOT_COLLECTED
+buckwheat,Buckwheat,LOT2_NOUVEAU,buckwheat,savory_and_staples,FLV_BUCKWHEAT,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+chickpea,Chickpea,LOT2_NOUVEAU,chickpea recipes,savory_and_staples,FLV_CHICKPEA,OFF_V2_CURATED_EXTENSION,« chickpea recipes » sous-couvre les autres recherches,NOT_COLLECTED
+lentil,Lentil,LOT2_NOUVEAU,lentil recipes,savory_and_staples,FLV_LENTIL,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+mushroom,Mushroom,LOT2_NOUVEAU,mushroom recipes,savory_and_staples,FLV_MUSHROOM,OFF_V2_CURATED_EXTENSION,"« mushroom recipes » cible les recherches culinaires, couverture non exhaustive",NOT_COLLECTED
+shiitake,Shiitake,LOT2_NOUVEAU,shiitake,asian_flavors,FLV_SHIITAKE,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+seaweed,Seaweed,LOT2_NOUVEAU,edible seaweed,asian_flavors,FLV_SEAWEED,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+tofu,Tofu,LOT2_NOUVEAU,tofu recipes,asian_flavors,FLV_TOFU,OFF_V2_CURATED_EXTENSION,« tofu recipes » sous-couvre les autres recherches,NOT_COLLECTED
+soy_sauce,Soy Sauce,LOT2_NOUVEAU,soy sauce,asian_flavors,FLV_SOY_SAUCE,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+avocado,Avocado,LOT2_NOUVEAU,avocado recipes,savory_and_staples,FLV_AVOCADO,OFF_V2_CURATED_EXTENSION,« avocado recipes » non équivalent à tous les usages d’avocat,NOT_COLLECTED
+sweet_potato,Sweet Potato,LOT2_NOUVEAU,sweet potato,savory_and_staples,FLV_SWEET_POTATO,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+black_bean,Black Bean,LOT2_NOUVEAU,black beans,savory_and_staples,FLV_BLACK_BEAN,OFF_V2_CURATED_EXTENSION,« black beans » nourriture,NOT_COLLECTED
+gingerbread,Gingerbread,LOT2_NOUVEAU,gingerbread,desserts,FLV_GINGERBREAD,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+cookie_dough,Cookie Dough,LOT2_NOUVEAU,cookie dough,desserts,FLV_COOKIE_DOUGH,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+brownie,Brownie,LOT2_NOUVEAU,brownie,desserts,FLV_BROWNIE,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+panna_cotta,Panna Cotta,LOT2_NOUVEAU,panna cotta,desserts,FLV_PANNA_COTTA,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+marshmallow,Marshmallow,LOT2_NOUVEAU,marshmallow,desserts,FLV_MARSHMALLOW,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+praline,Praline,LOT2_NOUVEAU,praline dessert,desserts,FLV_PRALINE,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+nougat,Nougat,LOT2_NOUVEAU,nougat,desserts,FLV_NOUGAT,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+harissa,Harissa,LOT2_NOUVEAU,harissa,savory_and_staples,FLV_HARISSA,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+konjac,Konjac,LOT2_NOUVEAU,konjac,asian_flavors,FLV_KONJAC,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+lotus,Lotus,LOT2_NOUVEAU,lotus root,asian_flavors,FLV_LOTUS,OFF_V2_CURATED_EXTENSION,« lotus root » plutôt que fleur/marque,NOT_COLLECTED
+tajin_seasoning,Tajin Seasoning,LOT2_NOUVEAU,tajin seasoning,savory_and_staples,FLV_TAJIN_SEASONING,OFF_V2_CURATED_EXTENSION,Attention marque Tajín et tagine; vérifier sémantique locale,NOT_COLLECTED
+pumpkin,Pumpkin,LOT2_NOUVEAU,pumpkin recipes,savory_and_staples,FLV_PUMPKIN,OFF_V2_CURATED_EXTENSION,« pumpkin recipes » ne mesure pas tous les usages du potiron,NOT_COLLECTED
+star_anise,Star Anise,LOT2_NOUVEAU,star anise spice,savory_and_staples,FLV_STAR_ANISE,OFF_V2_CURATED_EXTENSION,Requête indicative EN; vérifier interprétation locale/volume,NOT_COLLECTED
+black_pepper,Black Pepper,LOT2_NOUVEAU,black pepper spice,savory_and_staples,FLV_BLACK_PEPPER,OFF_V2_CURATED_EXTENSION,« black pepper spice » cible culinaires,NOT_COLLECTED
+cocoa,Cocoa,LOT2_NOUVEAU,cocoa powder,desserts,FLV_COCOA,JAPAN_V2_CURATED_SHARED,« cocoa powder » ne mesure pas tous les usages cacao,NOT_COLLECTED

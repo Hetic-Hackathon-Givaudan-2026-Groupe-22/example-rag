@@ -1,0 +1,151 @@
+﻿topic_id,lot,label,query_en,source_concept_id,collection_state,qa_state,note
+acai_bowl,V1_30_HISTORIQUE,Acai Bowl,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+baked_feta_pasta,V1_30_HISTORIQUE,Baked Feta Pasta,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+birria,V1_30_HISTORIQUE,Birria,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+butter_board,V1_30_HISTORIQUE,Butter Board,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+chamoy_pickle,V1_30_HISTORIQUE,Chamoy Pickle,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+charcoal_ice_cream,V1_30_HISTORIQUE,Charcoal Ice Cream,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+cloud_bread,V1_30_HISTORIQUE,Cloud Bread,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+cold_brew_coffee,V1_30_HISTORIQUE,Cold Brew Coffee,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+dalgona_coffee,V1_30_HISTORIQUE,Dalgona Coffee,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+dubai_chocolate,V1_30_HISTORIQUE,Dubai Chocolate,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+espresso_martini,V1_30_HISTORIQUE,Espresso Martini,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+freakshake,V1_30_HISTORIQUE,Freakshake,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+gochujang,V1_30_HISTORIQUE,Gochujang,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+grimace_shake,V1_30_HISTORIQUE,Grimace Shake,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+hot_honey,V1_30_HISTORIQUE,Hot Honey,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+kombucha,V1_30_HISTORIQUE,Kombucha,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+matcha,V1_30_HISTORIQUE,Matcha,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+mochi,V1_30_HISTORIQUE,Mochi,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+natures_cereal,V1_30_HISTORIQUE,Natures Cereal,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+oat_milk,V1_30_HISTORIQUE,Oat Milk,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+pancake_cereal,V1_30_HISTORIQUE,Pancake Cereal,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+pink_sauce,V1_30_HISTORIQUE,Pink Sauce,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+pistachio,V1_30_HISTORIQUE,Pistachio,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+poke_bowl,V1_30_HISTORIQUE,Poke Bowl,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+rainbow_bagel,V1_30_HISTORIQUE,Rainbow Bagel,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+raindrop_cake,V1_30_HISTORIQUE,Raindrop Cake,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+ube,V1_30_HISTORIQUE,Ube,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+unicorn_frappuccino,V1_30_HISTORIQUE,Unicorn Frappuccino,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+whipped_lemonade,V1_30_HISTORIQUE,Whipped Lemonade,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+yuzu,V1_30_HISTORIQUE,Yuzu,,,HISTORICAL_REFERENCE_PRESERVED,LEGACY_QA_PRESERVED,See unmodified historical master SQLite; normalization is source-specific
+black_sesame,LOT1_60,Black Sesame,black sesame,FLV_BLACK_SESAME,USER_REPORTS_AVAILABLE_FOR_FIVE_TOPIC_IDS_VERIFY_FILES,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+hojicha,LOT1_60,Hojicha,hojicha,FLV_HOJICHA,USER_REPORTS_AVAILABLE_FOR_FIVE_TOPIC_IDS_VERIFY_FILES,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+miso,LOT1_60,Miso,miso,FLV_MISO,USER_REPORTS_AVAILABLE_FOR_FIVE_TOPIC_IDS_VERIFY_FILES,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+kimchi,LOT1_60,Kimchi,kimchi,FLV_KIMCHI,USER_REPORTS_AVAILABLE_FOR_FIVE_TOPIC_IDS_VERIFY_FILES,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+kefir,LOT1_60,Kefir,kefir,FLV_KEFIR,USER_REPORTS_AVAILABLE_FOR_FIVE_TOPIC_IDS_VERIFY_FILES,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+koji,LOT1_60,Koji,koji fermentation,FLV_KOJI,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+tempeh,LOT1_60,Tempeh,tempeh,FLV_TEMPEH,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+natto,LOT1_60,Natto,natto,FLV_NATTO,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+sourdough,LOT1_60,Sourdough,sourdough,FLV_SOURDOUGH,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+rooibos,LOT1_60,Rooibos,rooibos tea,FLV_ROOIBOS,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+earl_grey,LOT1_60,Earl Grey,earl grey tea,FLV_EARL_GREY,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+matcha_latte,LOT1_60,Matcha Latte,matcha latte,FLV_MATCHA_LATTE,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,sous-concept ou proche de concept V1
+pandan,LOT1_60,Pandan,pandan food,FLV_PANDAN,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+shiso,LOT1_60,Shiso,shiso leaf,FLV_SHISO,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+tahini,LOT1_60,Tahini,tahini,FLV_TAHINI,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+jackfruit,LOT1_60,Jackfruit,jackfruit,FLV_JACKFRUIT,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+black_garlic,LOT1_60,Black Garlic,black garlic,FLV_BLACK_GARLIC,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+sakura,LOT1_60,Sakura,sakura food,FLV_SAKURA,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+calamansi,LOT1_60,Calamansi,calamansi,FLV_CALAMANSI,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+bergamot,LOT1_60,Bergamot,bergamot,FLV_BERGAMOT,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+elderflower,LOT1_60,Elderflower,elderflower,FLV_ELDERFLOWER,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+dragon_fruit,LOT1_60,Dragon Fruit,dragon fruit,FLV_DRAGON_FRUIT,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+guava,LOT1_60,Guava,guava,FLV_GUAVA,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+passion_fruit,LOT1_60,Passion Fruit,passion fruit,FLV_PASSION_FRUIT,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+kumquat,LOT1_60,Kumquat,kumquat,FLV_KUMQUAT,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+black_lime,LOT1_60,Black Lime,black lime food,FLV_BLACK_LIME,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+tamarind,LOT1_60,Tamarind,tamarind,FLV_TAMARIND,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+cardamom,LOT1_60,Cardamom,cardamom spice,FLV_CARDAMOM,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+turmeric,LOT1_60,Turmeric,turmeric food,FLV_TURMERIC,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+saffron,LOT1_60,Saffron,saffron spice,FLV_SAFFRON,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+furikake,LOT1_60,Furikake,furikake seasoning,FLV_FURIKAKE,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+nori,LOT1_60,Nori,nori seaweed,FLV_NORI,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+wakame,LOT1_60,Wakame,wakame,FLV_WAKAME,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+kombu,LOT1_60,Kombu,kombu seaweed,FLV_KOMBU,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+bulgogi,LOT1_60,Bulgogi,bulgogi,FLV_BULGOGI,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+tom_yum,LOT1_60,Tom Yum,tom yum,FLV_TOM_YUM,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+zaatar,LOT1_60,Zaatar,zaatar,FLV_ZAATAR,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+ras_el_hanout,LOT1_60,Ras El Hanout,ras el hanout,FLV_RAS_EL_HANOUT,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+hibiscus,LOT1_60,Hibiscus,hibiscus tea,FLV_HIBISCUS,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+pumpkin_spice,LOT1_60,Pumpkin Spice,pumpkin spice,FLV_PUMPKIN_SPICE,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+hummus,LOT1_60,Hummus,hummus,FLV_HUMMUS,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+falafel,LOT1_60,Falafel,falafel,FLV_FALAFEL,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+shawarma,LOT1_60,Shawarma,shawarma,FLV_SHAWARMA,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+baklava,LOT1_60,Baklava,baklava,FLV_BAKLAVA,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+halva,LOT1_60,Halva,halva,FLV_HALVA,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+bubble_tea,LOT1_60,Bubble Tea,bubble tea,FLV_BUBBLE_TEA,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+taro,LOT1_60,Taro,taro food,FLV_TARO,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+speculoos,LOT1_60,Speculoos,speculoos,FLV_SPECULOOS,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+salted_caramel,LOT1_60,Salted Caramel,salted caramel,FLV_SALTED_CARAMEL,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+tiramisu,LOT1_60,Tiramisu,tiramisu,FLV_TIRAMISU,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+cheesecake,LOT1_60,Cheesecake,cheesecake,FLV_CHEESECAKE,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+churros,LOT1_60,Churros,churros,FLV_CHURROS,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+creme_brulee,LOT1_60,Creme Brulee,creme brulee,FLV_CREME_BRULEE,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+pistachio_cream,LOT1_60,Pistachio Cream,pistachio cream,FLV_PISTACHIO_CREAM,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,sous-concept ou proche de concept V1
+ube_halaya,LOT1_60,Ube Halaya,ube halaya,FLV_UBE_HALAYA,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+pistachio_chocolate,LOT1_60,Pistachio Chocolate,pistachio chocolate,FLV_PISTACHIO_CHOCOLATE,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,sous-concept ou proche de concept V1
+papaya,LOT1_60,Papaya,papaya fruit,FLV_PAPAYA,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+date_fruit,LOT1_60,Date Fruit,medjool dates,FLV_DATE_FRUIT,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+smoked_paprika,LOT1_60,Smoked Paprika,smoked paprika,FLV_SMOKED_PAPRIKA,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,
+pomegranate,LOT1_60,Pomegranate,pomegranate fruit,FLV_POMEGRANATE,PENDING,CONCEPT_SELECTED_SEARCH_TERM_TO_VALIDATE,homonymie/contexte a verifier
+mango,LOT2_60,Mango,mango,FLV_MANGO,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+lychee,LOT2_60,Lychee,lychee,FLV_LYCHEE,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+coconut,LOT2_60,Coconut,coconut food,FLV_COCONUT,NOT_COLLECTED,QUERY_NEEDS_REVIEW,"« coconut food » réduit ambiguïtés, mais sous-couvre"
+blueberry,LOT2_60,Blueberry,blueberry,FLV_BLUEBERRY,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+raspberry,LOT2_60,Raspberry,raspberry,FLV_RASPBERRY,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+peach,LOT2_60,Peach,peach,FLV_PEACH,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+watermelon,LOT2_60,Watermelon,watermelon,FLV_WATERMELON,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+fig,LOT2_60,Fig,fig fruit,FLV_FIG,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Mot anglais potentiellement ambigu; requête « fig fruit »
+cranberry,LOT2_60,Cranberry,cranberry,FLV_CRANBERRY,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+blackcurrant,LOT2_60,Blackcurrant,blackcurrant,FLV_BLACKCURRANT,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+clementine,LOT2_60,Clementine,clementine fruit,FLV_CLEMENTINE,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+vanilla,LOT2_60,Vanilla,vanilla flavor,FLV_VANILLA,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« vanilla flavor » restreint à contexte gustatif
+cinnamon,LOT2_60,Cinnamon,cinnamon spice,FLV_CINNAMON,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+ginger,LOT2_60,Ginger,ginger food,FLV_GINGER,NOT_COLLECTED,QUERY_NEEDS_REVIEW,"« ginger food » réduit ambiguïtés, mais sous-couvre"
+lavender,LOT2_60,Lavender,lavender food,FLV_LAVENDER,NOT_COLLECTED,QUERY_NEEDS_REVIEW,"« lavender food » réduit jardinage/parfum, faible volume possible"
+hazelnut,LOT2_60,Hazelnut,hazelnut,FLV_HAZELNUT,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+almond,LOT2_60,Almond,almond recipes,FLV_ALMOND,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« almond recipes » restreint à cuisine
+cashew,LOT2_60,Cashew,cashew nut,FLV_CASHEW,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+peanut_butter,LOT2_60,Peanut Butter,peanut butter,FLV_PEANUT_BUTTER,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+rosehip,LOT2_60,Rosehip,rosehip tea,FLV_ROSEHIP,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+honey,LOT2_60,Honey,honey food,FLV_HONEY,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« honey food » peut sous-couvrir la demande; relecture conseillée
+maple,LOT2_60,Maple,maple syrup,FLV_MAPLE,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« maple syrup » évite l’érable comme arbre/lieu
+brown_sugar,LOT2_60,Brown Sugar,brown sugar,FLV_BROWN_SUGAR,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+green_tea,LOT2_60,Green Tea,green tea,FLV_GREEN_TEA,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+black_tea,LOT2_60,Black Tea,black tea,FLV_BLACK_TEA,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+oolong_tea,LOT2_60,Oolong Tea,oolong tea,FLV_OOLONG_TEA,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+chamomile,LOT2_60,Chamomile,chamomile tea,FLV_CHAMOMILE,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+spirulina,LOT2_60,Spirulina,spirulina food,FLV_SPIRULINA,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête alimentaire; risque de contenus supplémentation
+truffle,LOT2_60,Truffle,truffle mushroom,FLV_TRUFFLE,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« truffle mushroom » exclut principalement les truffes chocolat
+wasabi,LOT2_60,Wasabi,wasabi,FLV_WASABI,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+ume,LOT2_60,Ume,ume plum,FLV_UME,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« ume plum » distingue le fruit du terme court
+citrus_sudachi,LOT2_60,Citrus Sudachi,sudachi citrus,FLV_CITRUS_SUDACHI,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Faible volume possible hors Japon; terme local à vérifier
+citrus_shikuwasa,LOT2_60,Citrus Shikuwasa,shikuwasa citrus,FLV_CITRUS_SHIKUWASA,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Faible volume possible hors Japon; translittérations multiples
+quinoa,LOT2_60,Quinoa,quinoa recipes,FLV_QUINOA,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« quinoa recipes » sous-couvre les mentions de quinoa
+buckwheat,LOT2_60,Buckwheat,buckwheat,FLV_BUCKWHEAT,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+chickpea,LOT2_60,Chickpea,chickpea recipes,FLV_CHICKPEA,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« chickpea recipes » sous-couvre les autres recherches
+lentil,LOT2_60,Lentil,lentil recipes,FLV_LENTIL,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+mushroom,LOT2_60,Mushroom,mushroom recipes,FLV_MUSHROOM,NOT_COLLECTED,QUERY_NEEDS_REVIEW,"« mushroom recipes » cible les recherches culinaires, couverture non exhaustive"
+shiitake,LOT2_60,Shiitake,shiitake,FLV_SHIITAKE,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+seaweed,LOT2_60,Seaweed,edible seaweed,FLV_SEAWEED,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+tofu,LOT2_60,Tofu,tofu recipes,FLV_TOFU,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« tofu recipes » sous-couvre les autres recherches
+soy_sauce,LOT2_60,Soy Sauce,soy sauce,FLV_SOY_SAUCE,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+avocado,LOT2_60,Avocado,avocado recipes,FLV_AVOCADO,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« avocado recipes » non équivalent à tous les usages d’avocat
+sweet_potato,LOT2_60,Sweet Potato,sweet potato,FLV_SWEET_POTATO,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+black_bean,LOT2_60,Black Bean,black beans,FLV_BLACK_BEAN,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« black beans » nourriture
+gingerbread,LOT2_60,Gingerbread,gingerbread,FLV_GINGERBREAD,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+cookie_dough,LOT2_60,Cookie Dough,cookie dough,FLV_COOKIE_DOUGH,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+brownie,LOT2_60,Brownie,brownie,FLV_BROWNIE,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+panna_cotta,LOT2_60,Panna Cotta,panna cotta,FLV_PANNA_COTTA,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+marshmallow,LOT2_60,Marshmallow,marshmallow,FLV_MARSHMALLOW,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+praline,LOT2_60,Praline,praline dessert,FLV_PRALINE,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+nougat,LOT2_60,Nougat,nougat,FLV_NOUGAT,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+harissa,LOT2_60,Harissa,harissa,FLV_HARISSA,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+konjac,LOT2_60,Konjac,konjac,FLV_KONJAC,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+lotus,LOT2_60,Lotus,lotus root,FLV_LOTUS,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« lotus root » plutôt que fleur/marque
+tajin_seasoning,LOT2_60,Tajin Seasoning,tajin seasoning,FLV_TAJIN_SEASONING,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Attention marque Tajín et tagine; vérifier sémantique locale
+pumpkin,LOT2_60,Pumpkin,pumpkin recipes,FLV_PUMPKIN,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« pumpkin recipes » ne mesure pas tous les usages du potiron
+star_anise,LOT2_60,Star Anise,star anise spice,FLV_STAR_ANISE,NOT_COLLECTED,QUERY_NEEDS_REVIEW,Requête indicative EN; vérifier interprétation locale/volume
+black_pepper,LOT2_60,Black Pepper,black pepper spice,FLV_BLACK_PEPPER,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« black pepper spice » cible culinaires
+cocoa,LOT2_60,Cocoa,cocoa powder,FLV_COCOA,NOT_COLLECTED,QUERY_NEEDS_REVIEW,« cocoa powder » ne mesure pas tous les usages cacao

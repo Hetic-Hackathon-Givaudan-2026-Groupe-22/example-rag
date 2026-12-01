@@ -1,0 +1,17 @@
+{
+  "source": "TRANSCRIPTION_CONSOLE_UTILISATRICE_2026-12-01",
+  "not_revalidated_against_uploaded_technical_report": true,
+  "release_directory": "SILLAGE_GT150_TECH_RELEASES/GT150_TECH_20261201T115640Z",
+  "local_db_file": "sillage_gt150_tech_curated.sqlite",
+  "sqlite_integrity_check": "ok",
+  "catalogued_concepts": 150,
+  "concepts_with_technical_pass": 147,
+  "series_total": 724,
+  "series_technical_pass": 636,
+  "series_review": 88,
+  "observations_all": 66889,
+  "observations_technical_pass": 59784,
+  "observations_review": 7105,
+  "m2_new_labels_validated": false,
+  "status": "TECHNICAL_PASS_NEQ_SCIENTIFIC_VALIDATION"
+}

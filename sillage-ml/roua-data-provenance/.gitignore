@@ -1,0 +1,27 @@
+# Fichiers sources / bases brutes ou dérivées — NE PAS PUBLIER AUTOMATIQUEMENT
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db3
+*.gz
+*.parquet
+*.pickle
+*.joblib
+*.pkl
+*.pt
+*.h5
+*.onnx
+__pycache__/
+*.pyc
+.env
+*.key
+*.pem
+*credentials*
+*secret*
+raw/
+raw_batches/
+raw_downloads/
+private_data/
+local_datasets/
+.DS_Store

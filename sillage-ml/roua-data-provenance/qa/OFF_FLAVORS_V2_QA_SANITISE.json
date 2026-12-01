@@ -1,0 +1,95 @@
+{
+  "version": "sillage_off_flavor_evidence_v2",
+  "created_at_utc": "2026-11-30T20:21:44.659635+00:00",
+  "source_products_file": "[LOCAL_PATH_REDACTED]",
+  "source_links_file": "[LOCAL_PATH_REDACTED]",
+  "source_lexicon_file": "[LOCAL_PATH_REDACTED]",
+  "source_sha256": {
+    "products": "d76954fa13b6e0c4081776e5a887c28a5fb58cadbb72dca4967224e7f20079cf",
+    "pilot_links": "0c73bb830c766ab4f35c76e12b30acdb726f784db1ce3814640829e5f9dd43e8",
+    "lexicon": "edc78dee17ac0b644af87fcb68099755cb1b82b82376d29dd660386c4e996e32"
+  },
+  "source_scope": "63,374 products selected for 20 OFF pilot concepts; NOT full OFF export",
+  "status": "CANDIDATE_FLAVOR_EVIDENCE_NOT_TRAINING_APPROVED",
+  "warnings": [
+    "All entries are from the 20-concept-prefiltered OFF pilot. New flavor counts are biased by that selection.",
+    "Product name, ingredient text, taxonomy and declared flavor all count as DISTINCT kinds of textual candidate evidence.",
+    "Multiple flavors per product and name-level co-mentions are recorded; not proof of recipe or preferences.",
+    "OFF created_datetime is the database record timestamp, NOT launch, sales, or a longitudinal history of popularity.",
+    "OFF country tags are supplier/user declarations, NOT verified sale locations. Unstated market remains NULL.",
+    "No country assigned based on language, origin, brand or product category.",
+    "No concepts automatically approved for common V4; Japanese crosswalk through FLV IDs is provisional.",
+    "M2 labels and M3 true time series are NOT fabricated; monthly OFF events are record creation metadata.",
+    "M5 documents for retrieval are candidates, not an embedded/verified RAG index.",
+    "ODbL 1.0 obligations and source-specific rights require confirmation.",
+    "Original files and databases were not overwritten; no Git; no training."
+  ],
+  "counts": {
+    "off_products": 63374,
+    "off_legacy_pilot_links": 65150,
+    "flavor_concepts": 207,
+    "flavor_aliases": 884,
+    "off_declared_markets": 33397,
+    "flavor_mentions": 482789,
+    "flavor_product_links": 276058,
+    "flavor_associations": 22576,
+    "flavor_discovery_tags": 6121,
+    "off_product_created_events": 275228,
+    "monthly_off_record_events": 23684,
+    "off_country_presence": 622,
+    "m2_off_unlabeled_features": 622
+  },
+  "integrity": {
+    "sqlite": "ok",
+    "foreign_keys": null,
+    "orphan_legacy_links": 0,
+    "orphan_flavor_links": 0,
+    "market_link_rows": 33397,
+    "products_without_declared_market": 30107,
+    "products_with_at_least_one_candidate": 63374,
+    "concepts_with_candidate_evidence": 200,
+    "concepts_with_country_evidence": 199,
+    "name_level_concepts": 196,
+    "country_counts": {
+      "AE": 129,
+      "FR": 15096,
+      "JP": 417,
+      "KR": 91,
+      "US": 17664
+    },
+    "relation_counts": {
+      "FLAVOR_CLAIM_TEXT": 9055,
+      "INGREDIENT_TAXONOMY_TAG": 36093,
+      "INGREDIENT_TEXT_MENTION": 166525,
+      "PILOT20_LEGACY_MATCH": 830,
+      "PRODUCT_CATEGORY_TAG": 4054,
+      "PRODUCT_NAME_MENTION": 59501
+    }
+  },
+  "exports": {
+    "m1_flavor_product_evidence_v2.csv": 276058,
+    "m2_flavor_features_unlabeled_v2.csv": 622,
+    "m3_off_record_creation_monthly_v2.csv": 23684,
+    "m4_flavor_declared_market_presence_v2.csv": 622,
+    "flavor_associations_name_cooccurrence_v2.csv": 22576,
+    "flavor_discovery_tags_review_v2.csv": 6121,
+    "flavor_concepts_v2.csv": 207,
+    "flavor_mentions_examples_v2.csv": 61712,
+    "crosswalk_japan_flavor_review_v2.csv": 207,
+    "m5_off_flavor_rag_evidence_v2.jsonl": 63374
+  },
+  "outputs_sha256": {
+    "flavor_associations_name_cooccurrence_v2.csv": "94b3e65d367d188e5ceb919d872b009de1a31cf17861c2116b7a30675cbdf4d4",
+    "flavor_discovery_tags_review_v2.csv": "fe9892fe6fe50186d4f64239386e2c521bc55a9d04f219c3c446a91d3c6a0beb",
+    ".COMPLETED": "b9aa83a07959b2b6630d1cd275ac7a45d723054b2a3fdb85ce02c58182087c6f",
+    "m4_flavor_declared_market_presence_v2.csv": "1ee7864a5ed6d23f2c84b16f9769c9c3851bce226ef96dcc29568ce1a2b0fcca",
+    "sillage_off_flavor_evidence_v2.sqlite": "ebaea01e1416ec6180d09dc444148f3ccd75413ee637a9cc5159af07c0641535",
+    "flavor_concepts_v2.csv": "5686cbfdc3204c061439239206d402f3b4e2b07939b5cdd8ad926f013e4e2249",
+    "flavor_mentions_examples_v2.csv": "50f34e83853f49838691c6aca5f556d1f92607a2b73c7257dc28b92c42c4d945",
+    "crosswalk_japan_flavor_review_v2.csv": "c93f7714c85d45a78396cb058d9dcf46a85452caa407dc84066545fa9f890ee2",
+    "m3_off_record_creation_monthly_v2.csv": "c1253501288e75dd4597cccdb02276fbd4b1dead4e5101cadeb2bf4729713a32",
+    "m5_off_flavor_rag_evidence_v2.jsonl": "65b230fca11c0eb690edb29feeb6724621fabdd3e02720862813ab241b835f38",
+    "m2_flavor_features_unlabeled_v2.csv": "cc9cce2af680d8aed412a197f298d5eaf7af76d8e695aa53c1389b2b8164e0b2",
+    "m1_flavor_product_evidence_v2.csv": "ed526b4403448bfcf61f061d1a1d47b251cc7358d3f61c8238efcd82c50543c8"
+  }
+}

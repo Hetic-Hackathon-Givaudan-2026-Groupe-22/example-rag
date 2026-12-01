@@ -1,0 +1,238 @@
+{
+  "author": "Roua Cherni (@ROUA27)",
+  "period": "2026-11-30_2026-12-01",
+  "note": "Hashes of copies of source scripts/catalogue/SQL only; no hashes of confidential raw datasets here",
+  "files": [
+    {
+      "git_file": "scripts/master/sillage_master_setup_v1.py",
+      "source_archive": "SILLAGE_DATA_MASTER_SETUP_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/sillage_master_setup_v1.py",
+      "sha256": "b37f1cf6049824d0228b586ed0d49296057f76bee7d006879005b0e490ff78c9",
+      "bytes": 11948
+    },
+    {
+      "git_file": "scripts/master/sillage_master_preclean_audit_v1.py",
+      "source_archive": "SILLAGE_DATA_MASTER_PRE_CLEAN_AUDIT_V1_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/sillage_master_preclean_audit_v1.py",
+      "sha256": "6077360553bda310a5fdd4cf5f76698aa1806472a56521aca1889b7d710778ce",
+      "bytes": 12931
+    },
+    {
+      "git_file": "scripts/master/sillage_historical_clean_v1.py",
+      "source_archive": "SILLAGE_HISTORICAL_CLEAN_V1_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/sillage_historical_clean_v1.py",
+      "sha256": "e8ab0ffef6caa47ce9a89f52956f05f66cd794652a9a3b13421d440d21e25406",
+      "bytes": 9862
+    },
+    {
+      "git_file": "scripts/master/sillage_historical_review_v2.py",
+      "source_archive": "SILLAGE_HISTORICAL_REVIEW_V2_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/sillage_historical_review_v2.py",
+      "sha256": "fa84f173fbb08677f08f0e2c859ad5f83086cec308eda9adeb5016ea5c29d720",
+      "bytes": 9628
+    },
+    {
+      "git_file": "scripts/master/sillage_master_build_v1.py",
+      "source_archive": "SILLAGE_MASTER_BUILD_V1_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/sillage_master_build_v1.py",
+      "sha256": "fe57e87369b6b8c9a4e92c030c40532b44d56f1d1727589c7beb10715bb79a46",
+      "bytes": 18050
+    },
+    {
+      "git_file": "scripts/master/sillage_master_coverage_audit_v1.py",
+      "source_archive": "SILLAGE_MASTER_COVERAGE_AUDIT_V1_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/sillage_master_coverage_audit_v1.py",
+      "sha256": "d15562968fef1f6bb79722a82e9ebaf4edcbf5ff5876b8155b149a1e8a3665ec",
+      "bytes": 14821
+    },
+    {
+      "git_file": "scripts/off/sillage_off_clean_v1.py",
+      "source_archive": "SILLAGE_OFF_CLEAN_V1_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/sillage_off_clean_v1.py",
+      "sha256": "b7783b8356d58db59514a2ce3c1a234ab8fc5bf87e723afaacb7c05a658fadad",
+      "bytes": 15288
+    },
+    {
+      "git_file": "scripts/off/sillage_build_off_flavors_v2.py",
+      "source_archive": "SILLAGE_OFF_FLAVORS_GIVAUDAN_V2_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/sillage_build_off_flavors_v2.py",
+      "sha256": "79731c43280409afbfd0f2db4089b0eb5630e270541654a34a2c19ad1e6984e7",
+      "bytes": 33443
+    },
+    {
+      "git_file": "scripts/off/off_flavor_lexicon_v2.json",
+      "source_archive": "SILLAGE_OFF_FLAVORS_GIVAUDAN_V2_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/off_flavor_lexicon_v2.json",
+      "sha256": "edc78dee17ac0b644af87fcb68099755cb1b82b82376d29dd660386c4e996e32",
+      "bytes": 60303
+    },
+    {
+      "git_file": "scripts/off/sillage_global_full_off_v3.py",
+      "source_archive": "SILLAGE_GLOBAL_OFF_JAPON_GOOGLE_V3_KIT_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/sillage_global_full_off_v3.py",
+      "sha256": "a867b30ae3943882c74ab1bcb7db87ee047901db7bcff7d5586349f54a727c4f",
+      "bytes": 32897
+    },
+    {
+      "git_file": "scripts/off/off_flavor_lexicon_global_v3.json",
+      "source_archive": "SILLAGE_GLOBAL_OFF_JAPON_GOOGLE_V3_KIT_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/off_flavor_lexicon_global_v3.json",
+      "sha256": "50653d672201fc963702f15dfd14dde888e6b2861bfc2e6ce2a53680ae6ee085",
+      "bytes": 60485
+    },
+    {
+      "git_file": "scripts/japan/sillage_japan_clean_v1.py",
+      "source_archive": "SILLAGE_JAPAN_CAA_MEXT_CLEAN_V1_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/sillage_japan_clean_v1.py",
+      "sha256": "1b856eb0cbcebc3633a21c3abc47f495a8cbf48a6c6a9331e8ce851e2d0cc3cc",
+      "bytes": 12277
+    },
+    {
+      "git_file": "scripts/japan/sillage_build_japan_flavor_v2.py",
+      "source_archive": "SILLAGE_JAPAN_FLAVORS_GIVAUDAN_V2_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/sillage_build_japan_flavor_v2.py",
+      "sha256": "4d495a5868251ebecbd51f94b652a7018e65b9b8c5a9ff9cd84f1638338273c3",
+      "bytes": 39627
+    },
+    {
+      "git_file": "scripts/japan/import_jp_caa_v1.py",
+      "source_archive": "SILLAGE_JAPON_CAA_IMPORT_V1.zip",
+      "source_file": "tools/import_jp_caa_v1.py",
+      "sha256": "5ec79b546611d1d9b8df568e3826a0d45a115af6738b3befa5d4da0dd364b9b6",
+      "bytes": 10790
+    },
+    {
+      "git_file": "scripts/google_trends/sillage_gt_v2_plus60.py",
+      "source_archive": "SILLAGE_GT_V2_PLUS_60_2026-12-01.zip",
+      "source_file": "SILLAGE_GT_V2_PLUS_60_2026-12-01/sillage_gt_v2_plus60.py",
+      "sha256": "0288a340c8cd0738e725e82bae2d34aa34eb073ef23538e972bad22cb086a0c0",
+      "bytes": 18299
+    },
+    {
+      "git_file": "scripts/google_trends/sillage_gt_150_batch_import.py",
+      "source_archive": "SILLAGE_GT_150_LOT_115_2026-12-01.zip",
+      "source_file": "SILLAGE_GT_150_LOT_115_2026-12-01/sillage_gt_150_batch_import.py",
+      "sha256": "ab5fcf6a0a1b0e1971e7704d40681141560a132e5ca7d6397f662fdf0faeb513",
+      "bytes": 17440
+    },
+    {
+      "git_file": "scripts/google_trends/sillage_gt_auto_import_downloads.py",
+      "source_archive": "SILLAGE_GT_150_AUTOMATION_LOCALE_2026-12-01.zip",
+      "source_file": "sillage_gt_auto_import_downloads.py",
+      "sha256": "b34c5600075ebec9b1d1eff73dd1e0dfe713894099b1ee47b2eb878d9e71f6cb",
+      "bytes": 9087
+    },
+    {
+      "git_file": "scripts/google_trends/sillage_gt150_finaliser.py",
+      "source_archive": "SILLAGE_GT150_FINALISATION_SAFE_2026-12-01.zip",
+      "source_file": "SILLAGE_GT150_FINALISATION_SAFE_2026-12-01/sillage_gt150_finaliser.py",
+      "sha256": "be3b1d001cc1ca3a14437ba7b1066f5f16edd8f449a2905ce6ad019703490818",
+      "bytes": 15437
+    },
+    {
+      "git_file": "scripts/off/off_bulk/cli.py",
+      "source_archive": "SILLAGE_OFF_BULK_V2.zip",
+      "source_file": "SILLAGE_OFF_BULK_V2/off_bulk/cli.py",
+      "sha256": "12a061f8148596af429e622a8e8ac7eb4ab0c6862c200ff173c8b6482da0847d",
+      "bytes": 4643
+    },
+    {
+      "git_file": "scripts/off/off_bulk/__init__.py",
+      "source_archive": "SILLAGE_OFF_BULK_V2.zip",
+      "source_file": "SILLAGE_OFF_BULK_V2/off_bulk/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "git_file": "scripts/off/off_bulk/core.py",
+      "source_archive": "SILLAGE_OFF_BULK_HOTFIX_V2_1.zip",
+      "source_file": "off_bulk/core.py",
+      "sha256": "ea2e61e5efed7deb9eb00515bda4319e8bc7f826e05dedff67cf3f9d9561f781",
+      "bytes": 14979
+    },
+    {
+      "git_file": "scripts/off/off_bulk/relations.py",
+      "source_archive": "SILLAGE_OFF_BULK_HOTFIX_V2_1.zip",
+      "source_file": "off_bulk/relations.py",
+      "sha256": "f2c473c2e7b62145bac52862dd56e0581b060bdc037fbf7ea8ad8ae5b8cc7751",
+      "bytes": 3090
+    },
+    {
+      "git_file": "scripts/off/tests/test_off_bulk.py",
+      "source_archive": "SILLAGE_OFF_BULK_HOTFIX_V2_1.zip",
+      "source_file": "tests/test_off_bulk.py",
+      "sha256": "f24c81c7536bf380cc6c95fb421555ca83c7cfe717aa0446032de1839b40c389",
+      "bytes": 5404
+    },
+    {
+      "git_file": "scripts/off/audit_off_candidates.py",
+      "source_archive": "SILLAGE_OFF_AUDIT_V2_2.zip",
+      "source_file": "SILLAGE_OFF_AUDIT_V2_2/audit_off_candidates.py",
+      "sha256": "256c80ee3ed2e8e37a4ddcc288f0c06c512c004e2db4aeff90ceff8dea23ec87",
+      "bytes": 9785
+    },
+    {
+      "git_file": "scripts/off/TESTS_OFF_V2.py",
+      "source_archive": "SILLAGE_OFF_FLAVORS_GIVAUDAN_V2_2026-11-30.zip",
+      "source_file": "SILLAGE_DATA_MASTER_V1/tools/TESTS_OFF_V2.py",
+      "sha256": "0952a3008667756a48a871641ae3324c09c6f89c3990974418e9328aace1e76f",
+      "bytes": 1649
+    },
+    {
+      "git_file": "sql/requetes_off_japan_gt_v3.sql",
+      "source_archive": "SILLAGE_GLOBAL_OFF_JAPON_GOOGLE_V3_KIT_2026-11-30.zip",
+      "source_file": "EXEMPLES_REQUETES_SQL.sql",
+      "sha256": "4c5be613c15e5620acc584d7e91a6d325a9f889003dd028a949df641645389b9",
+      "bytes": 2000
+    },
+    {
+      "git_file": "sql/requetes_japon_v2.sql",
+      "source_archive": "SILLAGE_JAPAN_FLAVORS_GIVAUDAN_V2_2026-11-30.zip",
+      "source_file": "SILLAGE_JAPAN_FLAVOR_EVIDENCE_V2/EXEMPLES_SQL_V2.sql",
+      "sha256": "d8fd33db9af39f2f40e693530506c4afa84de9053abf5528df15fbc2d86030a7",
+      "bytes": 1491
+    },
+    {
+      "git_file": "catalogues/01_REGISTRE_150_CONCEPTS.csv",
+      "source_archive": "SILLAGE_GT_150_LOT_115_2026-12-01.zip",
+      "source_file": "SILLAGE_GT_150_LOT_115_2026-12-01/01_REGISTRE_150_CONCEPTS.csv",
+      "sha256": "0824f6417e41b085a312f2f470689556316ae09f955ff9bd7d7476f5748f96d2",
+      "bytes": 20846
+    },
+    {
+      "git_file": "catalogues/02_CATALOGUE_LOT2_60_CONCEPTS.csv",
+      "source_archive": "SILLAGE_GT_150_LOT_115_2026-12-01.zip",
+      "source_file": "SILLAGE_GT_150_LOT_115_2026-12-01/02_CATALOGUE_LOT2_60_CONCEPTS.csv",
+      "sha256": "288c5f9c74ceb9c8079fe7f906bc9d0174af16863cfe06aeaf041969d0e0f0c3",
+      "bytes": 15649
+    },
+    {
+      "git_file": "catalogues/03_RESTE_115_A_COLLECTER.csv",
+      "source_archive": "SILLAGE_GT_150_LOT_115_2026-12-01.zip",
+      "source_file": "SILLAGE_GT_150_LOT_115_2026-12-01/03_RESTE_115_A_COLLECTER.csv",
+      "sha256": "8d95c9bea6ab09be857fb20a297668f6caf80c885c0cf34833a794166d07b66c",
+      "bytes": 17613
+    },
+    {
+      "git_file": "catalogues/04_PLAN_EXPORT_COMPARAISON_5_TERMES.csv",
+      "source_archive": "SILLAGE_GT_150_LOT_115_2026-12-01.zip",
+      "source_file": "SILLAGE_GT_150_LOT_115_2026-12-01/04_PLAN_EXPORT_COMPARAISON_5_TERMES.csv",
+      "sha256": "c5c07ee638c954104abba8863b26d68fc493d748a2e01b98f97d523e8dfdb2d3",
+      "bytes": 43166
+    },
+    {
+      "git_file": "catalogues/05_CORRESPONDANCE_COLONNES_ET_CONCEPTS.csv",
+      "source_archive": "SILLAGE_GT_150_LOT_115_2026-12-01.zip",
+      "source_file": "SILLAGE_GT_150_LOT_115_2026-12-01/05_CORRESPONDANCE_COLONNES_ET_CONCEPTS.csv",
+      "sha256": "6fe58c19e7397196ac134df3955cb99883e07ccd1b5769e68cba2a7382cbba6c",
+      "bytes": 61257
+    },
+    {
+      "git_file": "catalogues/TABLEAU_LIENS_EXPORTS.html",
+      "source_archive": "SILLAGE_GT_150_LOT_115_2026-12-01.zip",
+      "source_file": "SILLAGE_GT_150_LOT_115_2026-12-01/TABLEAU_LIENS_EXPORTS.html",
+      "sha256": "7ec40d1cff077e2666a3705d07338265861438cfcb8f68392ec55763702504c7",
+      "bytes": 45098
+    }
+  ]
+}

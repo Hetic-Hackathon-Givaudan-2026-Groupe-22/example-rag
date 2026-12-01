@@ -1,0 +1,43 @@
+{
+  "version": "SILLAGE_JAPAN_FLAVOR_EVIDENCE_V2",
+  "database_input_sha256": "9b7cad414ff02149f88c86396695606bf79e39c4a2d5995765c59b3619f8e6e2",
+  "input": "[LOCAL_PATH_REDACTED]",
+  "snapshot_date": "2026-11-30",
+  "sqlite_integrity": "ok",
+  "foreign_key_errors": 0,
+  "original_caa_filings": 11680,
+  "original_mext_foods": 2538,
+  "caa_filings_with_detected_food_flavor": 4603,
+  "caa_filings_without_flavor_match_retained_in_caa_filings": 7077,
+  "distinct_caa_flavor_record_links": 6096,
+  "monthly_notification_mentions_sum": 6096,
+  "non_exclusive_concept_links": true,
+  "MEXT_is_not_CAA_monthly_activity": true,
+  "lexical_alias_ambiguities": 0,
+  "ignored_generic_mext_families": 7,
+  "tables": {
+    "flavor_concepts_v2": 982,
+    "flavor_aliases_v2": 1162,
+    "flavor_mentions_v2": 14271,
+    "flavor_product_links_v2": 9511,
+    "flavor_associations_v2": 2759,
+    "flavor_discovery_review_v2": 739,
+    "flavor_monthly_activity_v2": 32760,
+    "flavor_weekly_activity_v2": 87840,
+    "flavor_module_features_v2": 982,
+    "flavor_global_crosswalk_review_v2": 20
+  },
+  "matcha_caa_declared": 77,
+  "pistachio_caa_declared": 1,
+  "dubai_chocolate_caa_declared": 0,
+  "disclaimer": [
+    "Presence = explicit textual food/flavor evidence in a Japanese regulatory declaration, OR source food reference, NOT proof of physical ingredient, actual sales or consumption.",
+    "M1-M5 data contracts are available, but buzz/trend labels, 12-week predictions and cross-market results are NOT fabricated.",
+    "Lexical matches require semantic review (Japanese brand names, nested aliases, homonyms, Japanese NLP not complete).",
+    "Flavor association = co-mentions in same CAA record, NOT proven pairing or recipe composition.",
+    "Snapshot as-of 2026-11-30: historical point-in-time validity NOT independently established; hindsight leakage risk.",
+    "All 11,680 original CAA and 2,538 original MEXT records remain in V1 tables; 0 detections means not matched by this dictionary, NOT no presence.",
+    "Source rights and third-party training/reuse permissions require review.",
+    "This creates a new V2 db; the V1 source and global SILLAGE master are untouched."
+  ]
+}

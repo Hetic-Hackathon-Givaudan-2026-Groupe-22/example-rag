@@ -1,0 +1,41 @@
+{
+  "version": "SILLAGE_GLOBAL_FULL_OFF_V3_2026_11_30",
+  "status": "FULL_OFF_DUMP_SCANNED_UNVALIDATED_LEXICAL_CANDIDATES",
+  "sqlite_integrity": "ok",
+  "source_off_sha256": "22d3bf9aedc7d1a350d22c4cdea355f465f5eefbf592f4136028465e042c5575",
+  "off_rows_scanned": 4940837,
+  "off_valid_barcodes_rows": 4940837,
+  "off_invalid_code_rows_retained": 0,
+  "off_rows_with_created_record_date": 4940837,
+  "off_products_with_lexicon_hits": 2305605,
+  "off_flavor_mention_insert_attempts": 10406424,
+  "off_candidate_association_insert_attempts": 12482794,
+  "off_ingredient_tag_vocab_size": 2035190,
+  "off_ingredient_tag_product_links": 32528862,
+  "off_name_flavor_discovery_phrase_count": 19509,
+  "off_declared_market_rows_by_market": {
+    "FR": 1302882,
+    "US": 1008002,
+    "JP": 48675,
+    "AE": 9746,
+    "KR": 3548
+  },
+  "off_monthly_record_aggregate_rows": 63900,
+  "global_candidate_flavor_concepts": 1096,
+  "google_trends_rows_retained": 12784,
+  "japan_caa_filings_retained": 11680,
+  "japan_mext_references_retained": 2538,
+  "japan_v2_copied_tables": 29,
+  "original_inputs_unchanged": true,
+  "warnings": [
+    "OFF ingredient taxonomy discovery includes generic/ambiguous tokens and must be curated.",
+    "Name mentions, aroma claims and ingredient tags are different relation types; no labeling as ground truth.",
+    "OFF record creation is NOT product launch or true historical sales.",
+    "Country is evidence jurisdiction or OFF declared country, not food origin.",
+    "CAA notification is not product launch. JP point-in-time validity requires source history.",
+    "Legacy V4 concept mappings unapproved. Wikimedia is language scoped, not country.",
+    "Check ODbL and source rights before combination with proprietary data.",
+    "No training, no model labels generated."
+  ],
+  "absolute_local_paths_excluded_from_public_report": true
+}

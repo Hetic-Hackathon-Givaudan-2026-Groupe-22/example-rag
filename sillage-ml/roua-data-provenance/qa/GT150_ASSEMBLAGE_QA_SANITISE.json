@@ -1,0 +1,32 @@
+{
+  "status": "CANDIDATE_NOT_RELEASE_READY",
+  "release_ready": false,
+  "v1_rows_unmodified": 12784,
+  "v1_concepts_unmodified": 30,
+  "new_concepts_with_observations": 120,
+  "distinct_concepts_in_assembly": 150,
+  "target_concepts": 150,
+  "missing_concepts_to_target": 0,
+  "new_monthly_observations": 54105,
+  "all_monthly_observations_including_v1": 66889,
+  "new_series_coverage_count": 588,
+  "files_processed": {
+    "SINGLE_CSV_FILES": 23,
+    "BATCH_CSV_FILES": 114
+  },
+  "rejections": 1637,
+  "duplicate_rows_in_candidate_sources_ignored": 0,
+  "complete_94month_series_candidates": 556,
+  "cnn_min36month_series_candidates": 578,
+  "warnings": [
+    "Batch five-term comparison indices are shared within the batch and NOT comparable to single-term or other batches",
+    "Five-term comparison can suppress small signals; review ALL_ZERO flags and missing values",
+    "Existing Google historical series have different normalization windows; not recomputed here",
+    "No label generation for M2; do not retrain supervised classifier with unapproved labels",
+    "No sales measured",
+    "No new observations fabricated; provenance retained",
+    "Check rights before external/public release"
+  ],
+  "source_file_sha256_count": 137,
+  "source_paths_excluded_from_public_report": true
+}

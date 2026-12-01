@@ -1,0 +1,2591 @@
+{
+  "status": "CURATED_LEXICAL_CANDIDATES_NOT_VALIDATED",
+  "concepts": [
+    {
+      "concept_id": "FLV_MATCHA",
+      "canonical_name": "MATCHA",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "matcha",
+        "抹茶",
+        "まっちゃ",
+        "マッチャ",
+        "thé matcha",
+        "té matcha",
+        "matcha tea",
+        "matcha powder"
+      ]
+    },
+    {
+      "concept_id": "FLV_PISTACHIO",
+      "canonical_name": "PISTACHIO",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "pistachio",
+        "ピスタチオ",
+        "ぴすたちお",
+        "pistache",
+        "pistaches",
+        "pistacchio",
+        "pistacho",
+        "pistazie",
+        "pistachios",
+        "pistachio nuts",
+        "pistachio nut",
+        "pistachio-nuts"
+      ]
+    },
+    {
+      "concept_id": "FLV_DUBAI_CHOCOLATE",
+      "canonical_name": "DUBAI_CHOCOLATE",
+      "concept_type": "CONFECTIONERY_TREND",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "dubai chocolate",
+        "ドバイチョコレート",
+        "ドバイチョコ",
+        "ドバイ・チョコ",
+        "dubai style chocolate",
+        "dubai-style chocolate",
+        "chocolat dubai",
+        "chocolat dubaï",
+        "chocolat style dubai",
+        "dubai chocolate bar"
+      ]
+    },
+    {
+      "concept_id": "FLV_CHOCOLATE",
+      "canonical_name": "CHOCOLATE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "chocolate",
+        "チョコレート",
+        "チョコ",
+        "ショコラ",
+        "chocolat",
+        "chocolates",
+        "chocolats",
+        "cioccolato",
+        "schokolade",
+        "dark chocolate",
+        "milk chocolate"
+      ]
+    },
+    {
+      "concept_id": "FLV_COCOA",
+      "canonical_name": "COCOA",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "cocoa",
+        "ココア",
+        "カカオ",
+        "cacao",
+        "kakao"
+      ]
+    },
+    {
+      "concept_id": "FLV_YUZU",
+      "canonical_name": "YUZU",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "yuzu",
+        "ゆず",
+        "ユズ",
+        "柚子",
+        "yuja",
+        "유자"
+      ]
+    },
+    {
+      "concept_id": "FLV_LEMON",
+      "canonical_name": "LEMON",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "lemon",
+        "レモン",
+        "檸檬",
+        "citron",
+        "limón",
+        "limone",
+        "zitrone",
+        "lemon juice"
+      ]
+    },
+    {
+      "concept_id": "FLV_LIME",
+      "canonical_name": "LIME",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "lime",
+        "ライム",
+        "citron vert",
+        "lima",
+        "limette"
+      ]
+    },
+    {
+      "concept_id": "FLV_ORANGE",
+      "canonical_name": "ORANGE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "orange",
+        "オレンジ",
+        "naranja",
+        "arancia"
+      ]
+    },
+    {
+      "concept_id": "FLV_APPLE",
+      "canonical_name": "APPLE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "apple",
+        "りんご",
+        "リンゴ",
+        "林檎",
+        "アップル",
+        "pomme",
+        "manzana",
+        "mela",
+        "apfel",
+        "apple juice"
+      ]
+    },
+    {
+      "concept_id": "FLV_STRAWBERRY",
+      "canonical_name": "STRAWBERRY",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "strawberry",
+        "いちご",
+        "イチゴ",
+        "苺",
+        "ストロベリー",
+        "fraise",
+        "fraises",
+        "fresa",
+        "fragola",
+        "erdbeere"
+      ]
+    },
+    {
+      "concept_id": "FLV_RASPBERRY",
+      "canonical_name": "RASPBERRY",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "raspberry",
+        "ラズベリー",
+        "framboise",
+        "framboises",
+        "frambuesa",
+        "lampone",
+        "himbeere"
+      ]
+    },
+    {
+      "concept_id": "FLV_BLUEBERRY",
+      "canonical_name": "BLUEBERRY",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "blueberry",
+        "ブルーベリー",
+        "myrtille",
+        "myrtilles",
+        "arándano",
+        "mirtillo",
+        "blaubeere"
+      ]
+    },
+    {
+      "concept_id": "FLV_BLACKBERRY",
+      "canonical_name": "BLACKBERRY",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "blackberry",
+        "ブラックベリー",
+        "mûre",
+        "mûres",
+        "mora",
+        "mores",
+        "brombeere"
+      ]
+    },
+    {
+      "concept_id": "FLV_GRAPE",
+      "canonical_name": "GRAPE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "grape",
+        "ぶどう",
+        "ブドウ",
+        "葡萄",
+        "グレープ",
+        "raisin",
+        "raisins",
+        "uva",
+        "traube"
+      ]
+    },
+    {
+      "concept_id": "FLV_GRAPEFRUIT",
+      "canonical_name": "GRAPEFRUIT",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "grapefruit",
+        "グレープフルーツ",
+        "pamplemousse",
+        "pomelo rosa",
+        "toronja"
+      ]
+    },
+    {
+      "concept_id": "FLV_PEACH",
+      "canonical_name": "PEACH",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "peach",
+        "もも",
+        "モモ",
+        "桃",
+        "白桃",
+        "ピーチ",
+        "pêche",
+        "peches",
+        "pêches",
+        "durazno",
+        "melocotón",
+        "pesca",
+        "pfirsich"
+      ]
+    },
+    {
+      "concept_id": "FLV_MANGO",
+      "canonical_name": "MANGO",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "mango",
+        "マンゴー",
+        "mangue",
+        "mangó"
+      ]
+    },
+    {
+      "concept_id": "FLV_PINEAPPLE",
+      "canonical_name": "PINEAPPLE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "pineapple",
+        "パイナップル",
+        "パインアップル",
+        "パイン",
+        "ananas",
+        "piña",
+        "ananás"
+      ]
+    },
+    {
+      "concept_id": "FLV_BANANA",
+      "canonical_name": "BANANA",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "banana",
+        "バナナ",
+        "banane",
+        "plátano",
+        "platano",
+        "bananen"
+      ]
+    },
+    {
+      "concept_id": "FLV_COCONUT",
+      "canonical_name": "COCONUT",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "coconut",
+        "ココナッツ",
+        "ココナツ",
+        "noix de coco",
+        "coco",
+        "coconut milk",
+        "lait de coco",
+        "kokos"
+      ]
+    },
+    {
+      "concept_id": "FLV_PASSION_FRUIT",
+      "canonical_name": "PASSION_FRUIT",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "passion fruit",
+        "パッションフルーツ",
+        "fruit de la passion",
+        "maracuja",
+        "maracuyá",
+        "passionsfrucht"
+      ]
+    },
+    {
+      "concept_id": "FLV_LYCHEE",
+      "canonical_name": "LYCHEE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "lychee",
+        "ライチ",
+        "litchi",
+        "litchee",
+        "lichi"
+      ]
+    },
+    {
+      "concept_id": "FLV_CHERRY",
+      "canonical_name": "CHERRY",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "cherry",
+        "さくらんぼ",
+        "チェリー",
+        "cerise",
+        "cerises",
+        "cereza",
+        "ciliegia",
+        "kirsche"
+      ]
+    },
+    {
+      "concept_id": "FLV_MELON",
+      "canonical_name": "MELON",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "melon",
+        "メロン",
+        "melón",
+        "melone"
+      ]
+    },
+    {
+      "concept_id": "FLV_WATERMELON",
+      "canonical_name": "WATERMELON",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "watermelon",
+        "すいか",
+        "スイカ",
+        "西瓜",
+        "pastèque",
+        "sandía",
+        "anguria",
+        "wassermelone"
+      ]
+    },
+    {
+      "concept_id": "FLV_KIWI",
+      "canonical_name": "KIWI",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "kiwi",
+        "キウイ",
+        "キウイフルーツ",
+        "kiwifruit"
+      ]
+    },
+    {
+      "concept_id": "FLV_FIG",
+      "canonical_name": "FIG",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "fig",
+        "いちじく",
+        "イチジク",
+        "無花果",
+        "figue",
+        "figues",
+        "higo",
+        "feige"
+      ]
+    },
+    {
+      "concept_id": "FLV_POMEGRANATE",
+      "canonical_name": "POMEGRANATE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "pomegranate",
+        "ざくろ",
+        "ザクロ",
+        "石榴",
+        "grenade fruit",
+        "granada",
+        "melograno",
+        "granatapfel",
+        "pomegranate juice"
+      ]
+    },
+    {
+      "concept_id": "FLV_ACAI",
+      "canonical_name": "ACAI",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "acai",
+        "アサイー",
+        "アサイ",
+        "açaí",
+        "açaï",
+        "açai"
+      ]
+    },
+    {
+      "concept_id": "FLV_UBE",
+      "canonical_name": "UBE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "ube",
+        "ウベ"
+      ]
+    },
+    {
+      "concept_id": "FLV_BLACK_SESAME",
+      "canonical_name": "BLACK_SESAME",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "black sesame",
+        "黒ごま",
+        "黒ゴマ",
+        "黒胡麻",
+        "ブラックセサミ",
+        "sésame noir",
+        "sesame noir",
+        "sesamo nero",
+        "sésamo negro",
+        "black sesame seeds"
+      ]
+    },
+    {
+      "concept_id": "FLV_SESAME",
+      "canonical_name": "SESAME",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "sesame",
+        "ごま",
+        "ゴマ",
+        "胡麻",
+        "セサミ",
+        "sésame",
+        "sésamo",
+        "sesamo",
+        "sesam",
+        "sesame seeds",
+        "sesame seed"
+      ]
+    },
+    {
+      "concept_id": "FLV_SHISO",
+      "canonical_name": "SHISO",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "shiso",
+        "しそ",
+        "シソ",
+        "紫蘇"
+      ]
+    },
+    {
+      "concept_id": "FLV_GINGER",
+      "canonical_name": "GINGER",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "ginger",
+        "しょうが",
+        "ショウガ",
+        "生姜",
+        "ジンジャー",
+        "gingembre",
+        "jengibre",
+        "zenzero",
+        "ingwer"
+      ]
+    },
+    {
+      "concept_id": "FLV_CINNAMON",
+      "canonical_name": "CINNAMON",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "cinnamon",
+        "シナモン",
+        "肉桂",
+        "ニッキ",
+        "cannelle",
+        "canela",
+        "cannella",
+        "zimt"
+      ]
+    },
+    {
+      "concept_id": "FLV_VANILLA",
+      "canonical_name": "VANILLA",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "vanilla",
+        "バニラ",
+        "vanille",
+        "vainilla",
+        "vaniglia",
+        "vanillee"
+      ]
+    },
+    {
+      "concept_id": "FLV_MINT",
+      "canonical_name": "MINT",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "mint",
+        "ミント",
+        "ペパーミント",
+        "スペアミント",
+        "menthe",
+        "menta",
+        "minze"
+      ]
+    },
+    {
+      "concept_id": "FLV_BASIL",
+      "canonical_name": "BASIL",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "basil",
+        "バジル",
+        "basilic",
+        "albahaca",
+        "basilico"
+      ]
+    },
+    {
+      "concept_id": "FLV_ROSEMARY",
+      "canonical_name": "ROSEMARY",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "rosemary",
+        "ローズマリー"
+      ]
+    },
+    {
+      "concept_id": "FLV_LAVENDER",
+      "canonical_name": "LAVENDER",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "lavender",
+        "ラベンダー"
+      ]
+    },
+    {
+      "concept_id": "FLV_ROSE",
+      "canonical_name": "ROSE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "rose",
+        "ローズ",
+        "薔薇",
+        "rosa"
+      ]
+    },
+    {
+      "concept_id": "FLV_ROSEHIP",
+      "canonical_name": "ROSEHIP",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "rosehip",
+        "ローズヒップ"
+      ]
+    },
+    {
+      "concept_id": "FLV_SAKURA",
+      "canonical_name": "SAKURA",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "sakura",
+        "さくら",
+        "サクラ",
+        "桜"
+      ]
+    },
+    {
+      "concept_id": "FLV_HONEY",
+      "canonical_name": "HONEY",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "honey",
+        "はちみつ",
+        "ハチミツ",
+        "蜂蜜",
+        "ハニー",
+        "miel",
+        "miele",
+        "honig"
+      ]
+    },
+    {
+      "concept_id": "FLV_MAPLE",
+      "canonical_name": "MAPLE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "maple",
+        "メープル",
+        "メイプル",
+        "érable",
+        "sirop d érable",
+        "maple syrup",
+        "jarabe de arce"
+      ]
+    },
+    {
+      "concept_id": "FLV_CARAMEL",
+      "canonical_name": "CARAMEL",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "caramel",
+        "キャラメル",
+        "caramelo",
+        "caramello",
+        "caramell",
+        "caramelized sugar"
+      ]
+    },
+    {
+      "concept_id": "FLV_BROWN_SUGAR",
+      "canonical_name": "BROWN_SUGAR",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "brown sugar",
+        "黒糖",
+        "ブラウンシュガー",
+        "sucre brun",
+        "cassonade",
+        "azúcar moreno",
+        "zucchero di canna"
+      ]
+    },
+    {
+      "concept_id": "FLV_MOLASSES",
+      "canonical_name": "MOLASSES",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "molasses",
+        "黒蜜",
+        "くろみつ"
+      ]
+    },
+    {
+      "concept_id": "FLV_SALT",
+      "canonical_name": "SALT",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "salt",
+        "塩",
+        "ソルト",
+        "sel",
+        "sal",
+        "sale",
+        "salz"
+      ]
+    },
+    {
+      "concept_id": "FLV_COFFEE",
+      "canonical_name": "COFFEE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "coffee",
+        "コーヒー",
+        "café",
+        "cafe",
+        "kaffee",
+        "caffè",
+        "caffe"
+      ]
+    },
+    {
+      "concept_id": "FLV_MILK",
+      "canonical_name": "MILK",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "milk",
+        "ミルク",
+        "牛乳",
+        "lait",
+        "leche",
+        "latte",
+        "milch"
+      ]
+    },
+    {
+      "concept_id": "FLV_CHEESE",
+      "canonical_name": "CHEESE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "cheese",
+        "チーズ",
+        "fromage",
+        "queso",
+        "formaggio",
+        "käse"
+      ]
+    },
+    {
+      "concept_id": "FLV_YOGURT",
+      "canonical_name": "YOGURT",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "yogurt",
+        "ヨーグルト",
+        "yaourt",
+        "yoghurt",
+        "yogourt",
+        "yogur",
+        "joghurt"
+      ]
+    },
+    {
+      "concept_id": "FLV_CREAM",
+      "canonical_name": "CREAM",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "cream",
+        "クリーム",
+        "crème",
+        "crema",
+        "sahne"
+      ]
+    },
+    {
+      "concept_id": "FLV_BUTTER",
+      "canonical_name": "BUTTER",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "butter",
+        "バター",
+        "beurre",
+        "mantequilla",
+        "burro"
+      ]
+    },
+    {
+      "concept_id": "FLV_ALMOND",
+      "canonical_name": "ALMOND",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "almond",
+        "アーモンド",
+        "amande",
+        "amandes",
+        "almendra",
+        "mandorla",
+        "mandel",
+        "almonds"
+      ]
+    },
+    {
+      "concept_id": "FLV_HAZELNUT",
+      "canonical_name": "HAZELNUT",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "hazelnut",
+        "ヘーゼルナッツ",
+        "noisette",
+        "noisettes",
+        "avellana",
+        "nocciola",
+        "haselnuss",
+        "hazelnuts"
+      ]
+    },
+    {
+      "concept_id": "FLV_CASHEW",
+      "canonical_name": "CASHEW",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "cashew",
+        "カシューナッツ",
+        "noix de cajou",
+        "anacardo",
+        "cashew nut",
+        "cashew nuts"
+      ]
+    },
+    {
+      "concept_id": "FLV_WALNUT",
+      "canonical_name": "WALNUT",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "walnut",
+        "くるみ",
+        "クルミ",
+        "胡桃",
+        "noix",
+        "noix de grenoble",
+        "nuez",
+        "noce",
+        "walnuss"
+      ]
+    },
+    {
+      "concept_id": "FLV_PEANUT",
+      "canonical_name": "PEANUT",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "peanut",
+        "ピーナッツ",
+        "落花生",
+        "らっかせい",
+        "cacahuète",
+        "cacahuètes",
+        "cacahuete",
+        "arachide",
+        "mani",
+        "maní",
+        "erdnuss"
+      ]
+    },
+    {
+      "concept_id": "FLV_CHESTNUT",
+      "canonical_name": "CHESTNUT",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "chestnut",
+        "栗",
+        "くり",
+        "マロン",
+        "châtaigne",
+        "chataigne",
+        "castaña",
+        "castagna",
+        "kastanie"
+      ]
+    },
+    {
+      "concept_id": "FLV_HOJICHA",
+      "canonical_name": "HOJICHA",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "hojicha",
+        "ほうじ茶",
+        "焙じ茶",
+        "ホウジチャ"
+      ]
+    },
+    {
+      "concept_id": "FLV_GREEN_TEA",
+      "canonical_name": "GREEN_TEA",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "green tea",
+        "緑茶",
+        "グリーンティー",
+        "thé vert",
+        "te verde",
+        "té verde",
+        "grüner tee"
+      ]
+    },
+    {
+      "concept_id": "FLV_BLACK_TEA",
+      "canonical_name": "BLACK_TEA",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "black tea",
+        "紅茶",
+        "ブラックティー",
+        "thé noir",
+        "te negro",
+        "té negro",
+        "schwarzer tee"
+      ]
+    },
+    {
+      "concept_id": "FLV_OOLONG_TEA",
+      "canonical_name": "OOLONG_TEA",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "oolong tea",
+        "烏龍茶",
+        "ウーロン茶",
+        "ウーロン",
+        "oolong"
+      ]
+    },
+    {
+      "concept_id": "FLV_CHAMOMILE",
+      "canonical_name": "CHAMOMILE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "chamomile",
+        "カモミール",
+        "カミツレ"
+      ]
+    },
+    {
+      "concept_id": "FLV_MISO",
+      "canonical_name": "MISO",
+      "concept_type": "FERMENTED_FOOD",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "miso",
+        "味噌",
+        "みそ",
+        "ミソ",
+        "miso paste"
+      ]
+    },
+    {
+      "concept_id": "FLV_KIMCHI",
+      "canonical_name": "KIMCHI",
+      "concept_type": "FERMENTED_FOOD",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "kimchi",
+        "キムチ",
+        "김치"
+      ]
+    },
+    {
+      "concept_id": "FLV_GOCHUJANG",
+      "canonical_name": "GOCHUJANG",
+      "concept_type": "FERMENTED_FOOD",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "gochujang",
+        "コチュジャン",
+        "ゴチュジャン",
+        "gochujang paste"
+      ]
+    },
+    {
+      "concept_id": "FLV_KOMBUCHA",
+      "canonical_name": "KOMBUCHA",
+      "concept_type": "FERMENTED_FOOD",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "kombucha",
+        "コンブチャ",
+        "komboutcha"
+      ]
+    },
+    {
+      "concept_id": "FLV_KEFIR",
+      "canonical_name": "KEFIR",
+      "concept_type": "FERMENTED_FOOD",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "kefir",
+        "ケフィア",
+        "kéfir"
+      ]
+    },
+    {
+      "concept_id": "FLV_KOJI",
+      "canonical_name": "KOJI",
+      "concept_type": "FERMENTED_FOOD",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "koji",
+        "麹",
+        "こうじ",
+        "コウジ",
+        "米こうじ"
+      ]
+    },
+    {
+      "concept_id": "FLV_TEMPEH",
+      "canonical_name": "TEMPEH",
+      "concept_type": "FERMENTED_FOOD",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "tempeh",
+        "テンペ"
+      ]
+    },
+    {
+      "concept_id": "FLV_NATTO",
+      "canonical_name": "NATTO",
+      "concept_type": "FERMENTED_FOOD",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "natto",
+        "納豆"
+      ]
+    },
+    {
+      "concept_id": "FLV_TAHINI",
+      "canonical_name": "TAHINI",
+      "concept_type": "FOOD_INGREDIENT",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "tahini",
+        "タヒニ",
+        "tahina",
+        "tahin",
+        "طحينة"
+      ]
+    },
+    {
+      "concept_id": "FLV_SPIRULINA",
+      "canonical_name": "SPIRULINA",
+      "concept_type": "FOOD_INGREDIENT",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "spirulina",
+        "スピルリナ",
+        "spiruline",
+        "espirulina",
+        "spirulina concentrate"
+      ]
+    },
+    {
+      "concept_id": "FLV_SOURDOUGH",
+      "canonical_name": "SOURDOUGH",
+      "concept_type": "FOOD_TREND",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "sourdough",
+        "サワードウ",
+        "サワードー",
+        "levain",
+        "pan de masa madre",
+        "lievito madre",
+        "sauerteig",
+        "sourdough starter",
+        "wheat sourdough"
+      ]
+    },
+    {
+      "concept_id": "FLV_BIRRIA",
+      "canonical_name": "BIRRIA",
+      "concept_type": "FOOD_TREND",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "birria",
+        "ビリア"
+      ]
+    },
+    {
+      "concept_id": "FLV_PANDAN",
+      "canonical_name": "PANDAN",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "pandan",
+        "パンダン",
+        "pandanus"
+      ]
+    },
+    {
+      "concept_id": "FLV_JACKFRUIT",
+      "canonical_name": "JACKFRUIT",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "jackfruit",
+        "ジャックフルーツ",
+        "fruit du jacquier",
+        "nangka",
+        "jaca"
+      ]
+    },
+    {
+      "concept_id": "FLV_BLACK_GARLIC",
+      "canonical_name": "BLACK_GARLIC",
+      "concept_type": "FOOD_INGREDIENT",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "black garlic",
+        "黒にんにく",
+        "黒ニンニク"
+      ]
+    },
+    {
+      "concept_id": "FLV_GARLIC",
+      "canonical_name": "GARLIC",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "garlic",
+        "にんにく",
+        "ニンニク",
+        "大蒜",
+        "ガーリック",
+        "ail",
+        "ajo",
+        "aglio",
+        "knoblauch"
+      ]
+    },
+    {
+      "concept_id": "FLV_TRUFFLE",
+      "canonical_name": "TRUFFLE",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "truffle",
+        "トリュフ",
+        "truffe",
+        "trufa",
+        "tartufo",
+        "trüffel"
+      ]
+    },
+    {
+      "concept_id": "FLV_UMAMI",
+      "canonical_name": "UMAMI",
+      "concept_type": "TASTE",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "umami",
+        "うま味",
+        "旨味",
+        "旨み"
+      ]
+    },
+    {
+      "concept_id": "FLV_CHILI",
+      "canonical_name": "CHILI",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "chili",
+        "唐辛子",
+        "とうがらし",
+        "トウガラシ",
+        "チリ",
+        "piment",
+        "piments",
+        "pimiento picante",
+        "peperoncino"
+      ]
+    },
+    {
+      "concept_id": "FLV_WASABI",
+      "canonical_name": "WASABI",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "wasabi",
+        "わさび",
+        "ワサビ",
+        "山葵"
+      ]
+    },
+    {
+      "concept_id": "FLV_UME",
+      "canonical_name": "UME",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "ume",
+        "梅",
+        "うめ",
+        "ウメ",
+        "梅干し"
+      ]
+    },
+    {
+      "concept_id": "FLV_CITRUS_SUDACHI",
+      "canonical_name": "CITRUS_SUDACHI",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "citrus sudachi",
+        "すだち",
+        "スダチ",
+        "酢橘"
+      ]
+    },
+    {
+      "concept_id": "FLV_CITRUS_SHIKUWASA",
+      "canonical_name": "CITRUS_SHIKUWASA",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "citrus shikuwasa",
+        "シークワーサー",
+        "シークァーサー",
+        "シークヮーサー"
+      ]
+    },
+    {
+      "concept_id": "FLV_HIBISCUS",
+      "canonical_name": "HIBISCUS",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "hibiscus",
+        "ハイビスカス"
+      ]
+    },
+    {
+      "concept_id": "FLV_EARL_GREY",
+      "canonical_name": "EARL_GREY",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "earl grey",
+        "アールグレイ",
+        "earl gray"
+      ]
+    },
+    {
+      "concept_id": "FLV_VINEGAR",
+      "canonical_name": "VINEGAR",
+      "concept_type": "FLAVOR",
+      "origin": "JAPAN_V2_CURATED_SHARED",
+      "aliases": [
+        "vinegar",
+        "黒酢",
+        "りんご酢",
+        "酢",
+        "ビネガー",
+        "vinaigre",
+        "vinagre",
+        "aceto",
+        "essig"
+      ]
+    },
+    {
+      "concept_id": "FLV_TURMERIC",
+      "canonical_name": "TURMERIC",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "turmeric",
+        "curcuma",
+        "cúrcuma",
+        "kurkuma"
+      ]
+    },
+    {
+      "concept_id": "FLV_CARDAMOM",
+      "canonical_name": "CARDAMOM",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "cardamom",
+        "cardamome",
+        "cardamomo",
+        "kardamom"
+      ]
+    },
+    {
+      "concept_id": "FLV_SAFFRON",
+      "canonical_name": "SAFFRON",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "saffron",
+        "safran",
+        "azafrán",
+        "zafferano"
+      ]
+    },
+    {
+      "concept_id": "FLV_CUMIN",
+      "canonical_name": "CUMIN",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "cumin",
+        "comino",
+        "kümmel"
+      ]
+    },
+    {
+      "concept_id": "FLV_CORIANDER",
+      "canonical_name": "CORIANDER",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "coriander",
+        "coriandre",
+        "cilantro",
+        "coriandolo"
+      ]
+    },
+    {
+      "concept_id": "FLV_FENNEL",
+      "canonical_name": "FENNEL",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "fennel",
+        "fenouil",
+        "hinojo",
+        "finocchio"
+      ]
+    },
+    {
+      "concept_id": "FLV_PARSLEY",
+      "canonical_name": "PARSLEY",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "parsley",
+        "persil",
+        "perejil",
+        "prezzemolo"
+      ]
+    },
+    {
+      "concept_id": "FLV_THYME",
+      "canonical_name": "THYME",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "thyme",
+        "thym",
+        "tomillo",
+        "timo"
+      ]
+    },
+    {
+      "concept_id": "FLV_OREGANO",
+      "canonical_name": "OREGANO",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "oregano",
+        "origan",
+        "orégano"
+      ]
+    },
+    {
+      "concept_id": "FLV_NUTMEG",
+      "canonical_name": "NUTMEG",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "nutmeg",
+        "noix de muscade",
+        "muscade",
+        "nuez moscada"
+      ]
+    },
+    {
+      "concept_id": "FLV_CLOVE",
+      "canonical_name": "CLOVE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "clove",
+        "cloves",
+        "clou de girofle",
+        "girofle",
+        "clavo de olor"
+      ]
+    },
+    {
+      "concept_id": "FLV_STAR_ANISE",
+      "canonical_name": "STAR_ANISE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "star anise",
+        "badiane",
+        "anis estrellado"
+      ]
+    },
+    {
+      "concept_id": "FLV_ANISE",
+      "canonical_name": "ANISE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "anise",
+        "anis",
+        "anís"
+      ]
+    },
+    {
+      "concept_id": "FLV_BLACK_PEPPER",
+      "canonical_name": "BLACK_PEPPER",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "black pepper",
+        "poivre noir",
+        "pimienta negra"
+      ]
+    },
+    {
+      "concept_id": "FLV_WHITE_PEPPER",
+      "canonical_name": "WHITE_PEPPER",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "white pepper",
+        "poivre blanc",
+        "pimienta blanca"
+      ]
+    },
+    {
+      "concept_id": "FLV_SMOKED_PAPRIKA",
+      "canonical_name": "SMOKED_PAPRIKA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "smoked paprika",
+        "paprika fumé",
+        "pimentón ahumado"
+      ]
+    },
+    {
+      "concept_id": "FLV_PAPRIKA",
+      "canonical_name": "PAPRIKA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "paprika",
+        "pimenton",
+        "pimentón"
+      ]
+    },
+    {
+      "concept_id": "FLV_MUSTARD",
+      "canonical_name": "MUSTARD",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "mustard",
+        "moutarde",
+        "mostaza",
+        "senf"
+      ]
+    },
+    {
+      "concept_id": "FLV_CELERY",
+      "canonical_name": "CELERY",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "celery",
+        "céleri",
+        "apio",
+        "sedano"
+      ]
+    },
+    {
+      "concept_id": "FLV_CUCUMBER",
+      "canonical_name": "CUCUMBER",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "cucumber",
+        "concombre",
+        "pepino",
+        "cetriolo"
+      ]
+    },
+    {
+      "concept_id": "FLV_TOMATO",
+      "canonical_name": "TOMATO",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "tomato",
+        "tomatoes",
+        "tomate",
+        "tomates",
+        "pomodoro"
+      ]
+    },
+    {
+      "concept_id": "FLV_AVOCADO",
+      "canonical_name": "AVOCADO",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "avocado",
+        "avocat",
+        "aguacate",
+        "abacate"
+      ]
+    },
+    {
+      "concept_id": "FLV_CARROT",
+      "canonical_name": "CARROT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "carrot",
+        "carrots",
+        "carotte",
+        "carottes",
+        "zanahoria"
+      ]
+    },
+    {
+      "concept_id": "FLV_BEETROOT",
+      "canonical_name": "BEETROOT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "beetroot",
+        "beet",
+        "betterave",
+        "betteraves",
+        "remolacha"
+      ]
+    },
+    {
+      "concept_id": "FLV_SWEET_POTATO",
+      "canonical_name": "SWEET_POTATO",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "sweet potato",
+        "patate douce",
+        "boniato",
+        "batata"
+      ]
+    },
+    {
+      "concept_id": "FLV_PUMPKIN",
+      "canonical_name": "PUMPKIN",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "pumpkin",
+        "citrouille",
+        "potiron",
+        "calabaza",
+        "zucca"
+      ]
+    },
+    {
+      "concept_id": "FLV_RICE",
+      "canonical_name": "RICE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "rice",
+        "riz",
+        "arroz",
+        "riso"
+      ]
+    },
+    {
+      "concept_id": "FLV_QUINOA",
+      "canonical_name": "QUINOA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "quinoa"
+      ]
+    },
+    {
+      "concept_id": "FLV_BUCKWHEAT",
+      "canonical_name": "BUCKWHEAT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "buckwheat",
+        "sarrasin",
+        "alforfon",
+        "alforfón",
+        "grano saraceno"
+      ]
+    },
+    {
+      "concept_id": "FLV_OAT",
+      "canonical_name": "OAT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "oat",
+        "oats",
+        "avoine",
+        "avena",
+        "hafer"
+      ]
+    },
+    {
+      "concept_id": "FLV_CHICKPEA",
+      "canonical_name": "CHICKPEA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "chickpea",
+        "chickpeas",
+        "pois chiche",
+        "pois chiches",
+        "garbanzo"
+      ]
+    },
+    {
+      "concept_id": "FLV_BLACK_BEAN",
+      "canonical_name": "BLACK_BEAN",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "black bean",
+        "black beans",
+        "haricot noir",
+        "haricots noirs",
+        "frijol negro"
+      ]
+    },
+    {
+      "concept_id": "FLV_LENTIL",
+      "canonical_name": "LENTIL",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "lentil",
+        "lentils",
+        "lentille",
+        "lentilles",
+        "lenteja"
+      ]
+    },
+    {
+      "concept_id": "FLV_PEA",
+      "canonical_name": "PEA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "pea",
+        "green pea",
+        "petit pois",
+        "petits pois",
+        "guisante"
+      ]
+    },
+    {
+      "concept_id": "FLV_MUSHROOM",
+      "canonical_name": "MUSHROOM",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "mushroom",
+        "mushrooms",
+        "champignon",
+        "champignons",
+        "seta",
+        "funghi"
+      ]
+    },
+    {
+      "concept_id": "FLV_SHIITAKE",
+      "canonical_name": "SHIITAKE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "shiitake",
+        "shii take",
+        "椎茸",
+        "しいたけ"
+      ]
+    },
+    {
+      "concept_id": "FLV_PORCINI",
+      "canonical_name": "PORCINI",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "porcini",
+        "cèpe",
+        "cepe",
+        "boletus"
+      ]
+    },
+    {
+      "concept_id": "FLV_SEAWEED",
+      "canonical_name": "SEAWEED",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "seaweed",
+        "algue",
+        "algues",
+        "alga marina"
+      ]
+    },
+    {
+      "concept_id": "FLV_NORI",
+      "canonical_name": "NORI",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "nori",
+        "海苔",
+        "のり"
+      ]
+    },
+    {
+      "concept_id": "FLV_WAKAME",
+      "canonical_name": "WAKAME",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "wakame",
+        "わかめ",
+        "ワカメ"
+      ]
+    },
+    {
+      "concept_id": "FLV_KOMBU",
+      "canonical_name": "KOMBU",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "kombu",
+        "昆布",
+        "こんぶ"
+      ]
+    },
+    {
+      "concept_id": "FLV_FURIKAKE",
+      "canonical_name": "FURIKAKE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "furikake",
+        "ふりかけ"
+      ]
+    },
+    {
+      "concept_id": "FLV_TOFU",
+      "canonical_name": "TOFU",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "tofu",
+        "豆腐",
+        "とうふ"
+      ]
+    },
+    {
+      "concept_id": "FLV_SOY_SAUCE",
+      "canonical_name": "SOY_SAUCE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "soy sauce",
+        "soya sauce",
+        "sauce soja",
+        "salsa de soja",
+        "醤油"
+      ]
+    },
+    {
+      "concept_id": "FLV_TOM_YUM",
+      "canonical_name": "TOM_YUM",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "tom yum",
+        "tom yam",
+        "ต้มยำ"
+      ]
+    },
+    {
+      "concept_id": "FLV_BULGOGI",
+      "canonical_name": "BULGOGI",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "bulgogi",
+        "불고기"
+      ]
+    },
+    {
+      "concept_id": "FLV_HUMMUS",
+      "canonical_name": "HUMMUS",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "hummus",
+        "houmous",
+        "humus"
+      ]
+    },
+    {
+      "concept_id": "FLV_FALAFEL",
+      "canonical_name": "FALAFEL",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "falafel",
+        "falafels"
+      ]
+    },
+    {
+      "concept_id": "FLV_SHAWARMA",
+      "canonical_name": "SHAWARMA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "shawarma",
+        "chawarma",
+        "shaorma"
+      ]
+    },
+    {
+      "concept_id": "FLV_BAKLAVA",
+      "canonical_name": "BAKLAVA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "baklava",
+        "baklawa"
+      ]
+    },
+    {
+      "concept_id": "FLV_HALVA",
+      "canonical_name": "HALVA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "halva",
+        "halwa",
+        "حلاوة"
+      ]
+    },
+    {
+      "concept_id": "FLV_MOCHI",
+      "canonical_name": "MOCHI",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "mochi",
+        "もち",
+        "餅"
+      ]
+    },
+    {
+      "concept_id": "FLV_BUBBLE_TEA",
+      "canonical_name": "BUBBLE_TEA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "bubble tea",
+        "boba tea",
+        "thé aux perles",
+        "boba"
+      ]
+    },
+    {
+      "concept_id": "FLV_TARO",
+      "canonical_name": "TARO",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "taro",
+        "タロ",
+        "taro root"
+      ]
+    },
+    {
+      "concept_id": "FLV_ACAI_BOWL",
+      "canonical_name": "ACAI_BOWL",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "acai bowl",
+        "açaí bowl",
+        "bol d acai",
+        "açai bowl"
+      ]
+    },
+    {
+      "concept_id": "FLV_RAINDROP_CAKE",
+      "canonical_name": "RAINDROP_CAKE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "raindrop cake",
+        "水信玄餅"
+      ]
+    },
+    {
+      "concept_id": "FLV_RAINBOW_BAGEL",
+      "canonical_name": "RAINBOW_BAGEL",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "rainbow bagel"
+      ]
+    },
+    {
+      "concept_id": "FLV_COLD_BREW",
+      "canonical_name": "COLD_BREW",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "cold brew",
+        "café infusé à froid"
+      ]
+    },
+    {
+      "concept_id": "FLV_DALGONA_COFFEE",
+      "canonical_name": "DALGONA_COFFEE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "dalgona coffee",
+        "달고나 커피"
+      ]
+    },
+    {
+      "concept_id": "FLV_HOT_HONEY",
+      "canonical_name": "HOT_HONEY",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "hot honey",
+        "miel pimenté",
+        "spicy honey"
+      ]
+    },
+    {
+      "concept_id": "FLV_CHAMOY",
+      "canonical_name": "CHAMOY",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "chamoy"
+      ]
+    },
+    {
+      "concept_id": "FLV_TAJIN_SEASONING",
+      "canonical_name": "TAJIN_SEASONING",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "tajin seasoning",
+        "tajín seasoning",
+        "tajin spice",
+        "tajín spice"
+      ]
+    },
+    {
+      "concept_id": "FLV_POMELO",
+      "canonical_name": "POMELO",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "pomelo",
+        "pomélo"
+      ]
+    },
+    {
+      "concept_id": "FLV_DRAGON_FRUIT",
+      "canonical_name": "DRAGON_FRUIT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "dragon fruit",
+        "pitaya",
+        "pitahaya",
+        "fruit du dragon"
+      ]
+    },
+    {
+      "concept_id": "FLV_GUAVA",
+      "canonical_name": "GUAVA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "guava",
+        "goyave",
+        "guayaba"
+      ]
+    },
+    {
+      "concept_id": "FLV_PAPAYA",
+      "canonical_name": "PAPAYA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "papaya",
+        "papaye",
+        "pawpaw"
+      ]
+    },
+    {
+      "concept_id": "FLV_DATE_FRUIT",
+      "canonical_name": "DATE_FRUIT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "date fruit",
+        "dattes",
+        "dattes medjool",
+        "medjool dates",
+        "تمر"
+      ]
+    },
+    {
+      "concept_id": "FLV_PRUNE",
+      "canonical_name": "PRUNE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "prune",
+        "prunes",
+        "pruneau",
+        "pruneaux"
+      ]
+    },
+    {
+      "concept_id": "FLV_BLACKCURRANT",
+      "canonical_name": "BLACKCURRANT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "blackcurrant",
+        "cassis",
+        "grosella negra"
+      ]
+    },
+    {
+      "concept_id": "FLV_CRANBERRY",
+      "canonical_name": "CRANBERRY",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "cranberry",
+        "cranberries",
+        "canneberge",
+        "arándano rojo"
+      ]
+    },
+    {
+      "concept_id": "FLV_ELDERFLOWER",
+      "canonical_name": "ELDERFLOWER",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "elderflower",
+        "fleur de sureau",
+        "sureau"
+      ]
+    },
+    {
+      "concept_id": "FLV_ELDERBERRY",
+      "canonical_name": "ELDERBERRY",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "elderberry",
+        "baie de sureau"
+      ]
+    },
+    {
+      "concept_id": "FLV_CALAMANSI",
+      "canonical_name": "CALAMANSI",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "calamansi",
+        "calamondin"
+      ]
+    },
+    {
+      "concept_id": "FLV_BERGAMOT",
+      "canonical_name": "BERGAMOT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "bergamot",
+        "bergamote",
+        "bergamota"
+      ]
+    },
+    {
+      "concept_id": "FLV_KUMQUAT",
+      "canonical_name": "KUMQUAT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "kumquat",
+        "cumquat"
+      ]
+    },
+    {
+      "concept_id": "FLV_MANDARIN",
+      "canonical_name": "MANDARIN",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "mandarin",
+        "mandarine",
+        "mandarina"
+      ]
+    },
+    {
+      "concept_id": "FLV_CLEMENTINE",
+      "canonical_name": "CLEMENTINE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "clementine",
+        "clémentine",
+        "clementina"
+      ]
+    },
+    {
+      "concept_id": "FLV_PUMPKIN_SPICE",
+      "canonical_name": "PUMPKIN_SPICE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "pumpkin spice",
+        "épices pumpkin spice"
+      ]
+    },
+    {
+      "concept_id": "FLV_GINGERBREAD",
+      "canonical_name": "GINGERBREAD",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "gingerbread",
+        "pain d épices",
+        "pain d’épices",
+        "lebkuchen"
+      ]
+    },
+    {
+      "concept_id": "FLV_SPECULOOS",
+      "canonical_name": "SPECULOOS",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "speculoos",
+        "spéculoos",
+        "speculaas"
+      ]
+    },
+    {
+      "concept_id": "FLV_COOKIE_DOUGH",
+      "canonical_name": "COOKIE_DOUGH",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "cookie dough",
+        "pâte à cookies",
+        "pate a cookies"
+      ]
+    },
+    {
+      "concept_id": "FLV_SALTED_CARAMEL",
+      "canonical_name": "SALTED_CARAMEL",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "salted caramel",
+        "caramel beurre salé",
+        "caramel au beurre salé",
+        "caramelo salado"
+      ]
+    },
+    {
+      "concept_id": "FLV_CARAMELIZED_BISCUIT",
+      "canonical_name": "CARAMELIZED_BISCUIT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "caramelized biscuit",
+        "biscuit caramélisé"
+      ]
+    },
+    {
+      "concept_id": "FLV_TIRAMISU",
+      "canonical_name": "TIRAMISU",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "tiramisu",
+        "tiramisù"
+      ]
+    },
+    {
+      "concept_id": "FLV_CHEESECAKE",
+      "canonical_name": "CHEESECAKE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "cheesecake",
+        "gâteau au fromage",
+        "gateau au fromage"
+      ]
+    },
+    {
+      "concept_id": "FLV_BROWNIE",
+      "canonical_name": "BROWNIE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "brownie",
+        "brownies"
+      ]
+    },
+    {
+      "concept_id": "FLV_CHURROS",
+      "canonical_name": "CHURROS",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "churros",
+        "churro"
+      ]
+    },
+    {
+      "concept_id": "FLV_PANNA_COTTA",
+      "canonical_name": "PANNA_COTTA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "panna cotta",
+        "pannacotta"
+      ]
+    },
+    {
+      "concept_id": "FLV_CREME_BRULEE",
+      "canonical_name": "CREME_BRULEE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "creme brulee",
+        "crème brûlée"
+      ]
+    },
+    {
+      "concept_id": "FLV_MARSHMALLOW",
+      "canonical_name": "MARSHMALLOW",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "marshmallow",
+        "guimauve",
+        "malvavisco"
+      ]
+    },
+    {
+      "concept_id": "FLV_TOFFEE",
+      "canonical_name": "TOFFEE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "toffee",
+        "caramel anglais"
+      ]
+    },
+    {
+      "concept_id": "FLV_PRALINE",
+      "canonical_name": "PRALINE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "praline",
+        "praliné",
+        "pralina"
+      ]
+    },
+    {
+      "concept_id": "FLV_NOUGAT",
+      "canonical_name": "NOUGAT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "nougat",
+        "turrón",
+        "turron"
+      ]
+    },
+    {
+      "concept_id": "FLV_PEANUT_BUTTER",
+      "canonical_name": "PEANUT_BUTTER",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "peanut butter",
+        "beurre de cacahuète",
+        "beurre de cacahuetes",
+        "mantequilla de cacahuete"
+      ]
+    },
+    {
+      "concept_id": "FLV_ALMOND_BUTTER",
+      "canonical_name": "ALMOND_BUTTER",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "almond butter",
+        "purée d amande",
+        "pâte d amande"
+      ]
+    },
+    {
+      "concept_id": "FLV_CASHEW_BUTTER",
+      "canonical_name": "CASHEW_BUTTER",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "cashew butter",
+        "purée de cajou"
+      ]
+    },
+    {
+      "concept_id": "FLV_PISTACHIO_CREAM",
+      "canonical_name": "PISTACHIO_CREAM",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "pistachio cream",
+        "crème de pistache",
+        "crema di pistacchio"
+      ]
+    },
+    {
+      "concept_id": "FLV_STRACCIATELLA",
+      "canonical_name": "STRACCIATELLA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "stracciatella"
+      ]
+    },
+    {
+      "concept_id": "FLV_RAS_EL_HANOUT",
+      "canonical_name": "RAS_EL_HANOUT",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "ras el hanout",
+        "ras-el-hanout"
+      ]
+    },
+    {
+      "concept_id": "FLV_ZAATAR",
+      "canonical_name": "ZAATAR",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "zaatar",
+        "za atar",
+        "za’atar",
+        "za'atar"
+      ]
+    },
+    {
+      "concept_id": "FLV_HARISSA",
+      "canonical_name": "HARISSA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "harissa",
+        "هريسة"
+      ]
+    },
+    {
+      "concept_id": "FLV_TAMARIND",
+      "canonical_name": "TAMARIND",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "tamarind",
+        "tamarin",
+        "tamarindo"
+      ]
+    },
+    {
+      "concept_id": "FLV_BLACK_LIME",
+      "canonical_name": "BLACK_LIME",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "black lime",
+        "loomi",
+        "limoo amani"
+      ]
+    },
+    {
+      "concept_id": "FLV_VERMICELLI",
+      "canonical_name": "VERMICELLI",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "vermicelli",
+        "vermicelles"
+      ]
+    },
+    {
+      "concept_id": "FLV_POKE_BOWL",
+      "canonical_name": "POKE_BOWL",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "poke bowl",
+        "poké bowl"
+      ]
+    },
+    {
+      "concept_id": "FLV_UBE_HALAYA",
+      "canonical_name": "UBE_HALAYA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "ube halaya"
+      ]
+    },
+    {
+      "concept_id": "FLV_MATCHA_LATTE",
+      "canonical_name": "MATCHA_LATTE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "matcha latte",
+        "latte matcha",
+        "抹茶ラテ"
+      ]
+    },
+    {
+      "concept_id": "FLV_PISTACHIO_CHOCOLATE",
+      "canonical_name": "PISTACHIO_CHOCOLATE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "pistachio chocolate",
+        "chocolat pistache",
+        "chocolate pistacho"
+      ]
+    },
+    {
+      "concept_id": "FLV_OLIVE",
+      "canonical_name": "OLIVE",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "olive",
+        "olives",
+        "aceituna"
+      ]
+    },
+    {
+      "concept_id": "FLV_EXTRA_VIRGIN_OLIVE_OIL",
+      "canonical_name": "EXTRA_VIRGIN_OLIVE_OIL",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "extra virgin olive oil",
+        "huile d olive vierge extra",
+        "aceite de oliva virgen extra"
+      ]
+    },
+    {
+      "concept_id": "FLV_ROOIBOS",
+      "canonical_name": "ROOIBOS",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "rooibos",
+        "redbush"
+      ]
+    },
+    {
+      "concept_id": "FLV_ALOE_VERA",
+      "canonical_name": "ALOE_VERA",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "aloe vera",
+        "aloé vera"
+      ]
+    },
+    {
+      "concept_id": "FLV_KONJAC",
+      "canonical_name": "KONJAC",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "konjac",
+        "konnyaku",
+        "こんにゃく"
+      ]
+    },
+    {
+      "concept_id": "FLV_LOTUS",
+      "canonical_name": "LOTUS",
+      "concept_type": "FLAVOR_OR_FOOD_CANDIDATE",
+      "origin": "OFF_V2_CURATED_EXTENSION",
+      "aliases": [
+        "lotus",
+        "lotus root",
+        "racine de lotus",
+        "renkon",
+        "蓮根"
+      ]
+    }
+  ]
+}
